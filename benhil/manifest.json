@@ -1,0 +1,164 @@
+[
+ {
+  "key": "benhil",
+  "version": "BH-02",
+  "label": "Bendungan Hilir",
+  "mode": "MRT",
+  "tile": "jakpus",
+  "body": "n6196107722",
+  "theta": 0.7120943348136864,
+  "x": -1059.4494987891437,
+  "z": 3472.7755032000077,
+  "lon": 106.8179484,
+  "lat": -6.2150263,
+  "footprint": [
+   [
+    -100.0,
+    -9.65
+   ],
+   [
+    100.0,
+    -9.65
+   ],
+   [
+    100.0,
+    9.65
+   ],
+   [
+    -100.0,
+    9.65
+   ],
+   [
+    -100.0,
+    -9.65
+   ]
+  ],
+  "footprintSource": "Published 200 x 19.3 m box centred on the station node and bowed with the mapped tracks. No mapped outline.",
+  "length": 200.0,
+  "width": 19.3,
+  "platformZ": -16.6,
+  "rail": -17.7,
+  "concourse": -10.8,
+  "crown": 4.45,
+  "edge": 1.75,
+  "spacing": 6.928,
+  "bow": [
+   0.5255303481343581,
+   0.0008604691079890322,
+   0.00033274067065516263
+  ],
+  "bowResidualM": 0.5218841406743522,
+  "mappedHalfSpacingM": [
+   6.446250409081321,
+   7.624714275599431
+  ],
+  "stairs": [],
+  "stairGates": [],
+  "access": {},
+  "walks": {},
+  "gates": {
+   "A": [
+    -47.047017014854504,
+    30.487269238407084
+   ],
+   "B": [
+    28.158829572794115,
+    29.08240603227978
+   ],
+   "C": [
+    -45.070945299807484,
+    -27.046248911390457
+   ]
+  },
+  "gateIDs": {
+   "B": "n10121357653",
+   "C": "n10121357656",
+   "A": "n10121357657"
+  },
+  "heading": {
+   "A": -1,
+   "B": 1,
+   "C": -1
+  },
+  "headingWays": {
+   "A": "w1263553319",
+   "B": "w1263553317",
+   "C": "w1263520650"
+  },
+  "lifts": [
+   [
+    -15.269653070070591,
+    29.27728598263822
+   ],
+   [
+    -15.085226050401069,
+    -27.892890085890514
+   ]
+  ],
+  "liftIDs": {
+   "AB": "n10121357655",
+   "C": "n10121357654"
+  },
+  "hold": [
+   "Subsurface outline unverified",
+   "Illustrative rail height, platform edges and room layout",
+   "Passages between gates, lifts and concourse are inferred"
+  ],
+  "tracks": [
+   "w485764779",
+   "w512998833"
+  ],
+  "stops": {
+   "n3859689022": {
+    "ref": "1",
+    "track": "w485764779",
+    "local": [
+     -0.6055025018334654,
+     6.496904271382466
+    ]
+   },
+   "n6195583569": {
+    "ref": "2",
+    "track": "w512998833",
+    "local": [
+     1.2885751805077974,
+     -6.399989453817098
+    ]
+   }
+  },
+  "nodeOffset": [
+   0.0,
+   0.0
+  ],
+  "stopMidpointOffsetM": 0.34495679664816564,
+  "axisErrorDeg": 1.0067774393401265,
+  "trackBearingsDeg": [
+   50.20677743934013,
+   49.50999990640756
+  ],
+  "source": "source-register.md",
+  "asset": "benhil-detail.glb",
+  "sha256": "031efa4c55ab3d74762ed71cf23672617e758e8a9f529caf3e3cd70ec9405c08",
+  "bytes": 10765964,
+  "triangles": 199234,
+  "contextLOD": {
+   "asset": "benhil-context.glb",
+   "sha256": "9555447170b94c8ee1dc751ed801209424d1447478f6c2eaccb231907df26db3",
+   "bytes": 8974336,
+   "triangles": 166690
+  },
+  "city": {
+   "asset": "benhil-city.glb",
+   "sha256": "ffa1df23fa9d9ffa47257ac9f8ffda97b0412a3adff1a3598ab6c2887010d505",
+   "bytes": 8869612,
+   "triangles": 160298
+  },
+  "link": {
+   "asset": "benhil-link.glb",
+   "sha256": "86db8494df250814f5a430a4c75f2dfbff32d1383b0ec903923fc83b7c27bbdf",
+   "bytes": 19234016,
+   "triangles": 342104
+  },
+  "geometryOnly": true
+ }
+]

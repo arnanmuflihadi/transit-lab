@@ -1,0 +1,327 @@
+{
+ "station": {
+  "name": "Blok A",
+  "node": "n6196107727",
+  "lonlat": [
+   106.7971403,
+   -6.2557793
+  ],
+  "axis": 5.91,
+  "footprint": {
+   "id": "w1299089705",
+   "ring": [
+    [
+     106.7969677,
+     -6.2565077
+    ],
+    [
+     106.7971713,
+     -6.2565281
+    ],
+    [
+     106.7972098,
+     -6.2561489
+    ],
+    [
+     106.7972876,
+     -6.255381
+    ],
+    [
+     106.7973231,
+     -6.2550303
+    ],
+    [
+     106.7971193,
+     -6.2550099
+    ],
+    [
+     106.7970844,
+     -6.2553607
+    ],
+    [
+     106.7970105,
+     -6.2560844
+    ],
+    [
+     106.7969677,
+     -6.2565077
+    ]
+   ],
+   "axis": 5.79,
+   "length": 166.5,
+   "width": 22.67
+  },
+  "tracks": [
+   "w898547116",
+   "w898547118"
+  ],
+  "entrances": [
+   {
+    "id": "n4908429960",
+    "label": "C",
+    "lonlat": [
+     106.7972098,
+     -6.2561489
+    ]
+   },
+   {
+    "id": "n12033813715",
+    "label": "D",
+    "lonlat": [
+     106.7972876,
+     -6.255381
+    ]
+   },
+   {
+    "id": "n12033813753",
+    "label": "A",
+    "lonlat": [
+     106.7970105,
+     -6.2560844
+    ]
+   },
+   {
+    "id": "n12033813759",
+    "label": "B",
+    "lonlat": [
+     106.7970844,
+     -6.2553607
+    ]
+   }
+  ],
+  "classification": "elevated",
+  "facade": "Basket weave motif in cream, grey and yellow",
+  "roof": "Profile unverified",
+  "platform": "edge geometry unverified",
+  "published_m": "No adopted dimensions",
+  "photo": {
+   "page": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Blok_A_20190610.jpg",
+   "use": "link only",
+   "author": "Sumberjaya2014",
+   "date": "10 June 2019, 14:39:14",
+   "license": "CC BY-SA 4.0"
+  },
+  "uncertainty": "Published scope may differ from OSM. Entrances within 255 m are candidates. Cladding, dimensions and clearances require confirmation."
+ },
+ "sources": {
+  "profile": {
+   "title": "PT MRT Jakarta · Blok A · SBLA",
+   "url": "https://bisnis.jakartamrt.co.id/naming-right",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Link only",
+   "sha256": "76374ce12f57ab468e3b045522b4874f91a6c04af34bdb3fc06771ce62a6f1f3"
+  },
+  "front": {
+   "title": "PT MRT Jakarta · Blok A exterior",
+   "url": "https://cms-bisnis.jakartamrt.co.id/images/blok-a.png",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Link only"
+  },
+  "contract": {
+   "title": "PT MRT Jakarta · Phase 1 CP103",
+   "url": "https://djpk.kemenkeu.go.id/wp-content/uploads/2021/03/Foto-Kontraktor-Proyek-MRT-Jakarta-Fase-1-dan-Fase-2.pdf#page=2",
+   "publication": "2021",
+   "observed": "2026-12-20",
+   "rights": "Link only"
+  },
+  "engineering": {
+   "title": "Hewson · CP103 station form",
+   "url": "https://www.archify.com/index.php/hk/project/jakarta-mrt-contract-cp103-stations",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Link only"
+  },
+  "drawings": {
+   "title": "H&T · CP103 design scope",
+   "url": "https://hntconsultgroup.com/jakarta-mrt-phase-1/",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Link only"
+  },
+  "osm": {
+   "title": "© OpenStreetMap contributors · Java",
+   "url": "https://www.openstreetmap.org/way/1299089705",
+   "publication": "2026-12-06T21:21:20Z",
+   "observed": "2026-12-20",
+   "rights": "ODbL 1.0",
+   "sha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9",
+   "frame": [
+    106.82752125,
+    -6.1836195,
+    110672.31793973382,
+    110574
+   ],
+   "coordinates": "WGS84 longitude, latitude. Native x east and z south in model metres."
+  },
+  "kit": {
+   "title": "JIRE · rail kit and display frame",
+   "url": "site.json",
+   "publication": "Local model",
+   "observed": "2026-12-20",
+   "rights": "Internal study"
+  },
+  "street": {
+   "title": "Medelam · Stasiun MRT Blok A (November 2025)",
+   "url": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Blok_A_(November_2025).jpg",
+   "publication": "29 November 2025, 07:29:49",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Stasiun_MRT_Blok_A_(November_2025).jpg",
+   "sha256": "05cb701062ee33a47cdebc40fd150bf60fb41b743e0ce2b54cb5d4c0d93ba482",
+   "previewSha256": "b467122f18a3f044a4e7fb8b4ce13c75dd789fde4d141de6a7263a2e28267de4",
+   "author": "Medelam"
+  },
+  "platform": {
+   "title": "Sumberjaya2014 · Stasiun MRT Blok A 20190610",
+   "url": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Blok_A_20190610.jpg",
+   "publication": "10 June 2019, 14:39:14",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Stasiun_MRT_Blok_A_20190610.jpg",
+   "sha256": "d52ff18907f4455650da8b0525a9eb7b1a07e8bd045d35f74408fe3142cc3cc2",
+   "previewSha256": "8d1f92e95b259b1e670e87e9947bbf9284e35817cf6f3b89c28515001dea1652",
+   "author": "Sumberjaya2014"
+  },
+  "approach": {
+   "title": "Irfan Muhammad · Jakarta MRT TS12 entering Blok A Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_TS12_entering_Blok_A_Station.jpg",
+   "publication": "16 July 2019, 12:37:37",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_TS12_entering_Blok_A_Station.jpg",
+   "sha256": "d4c2e3ad2c58ea9dea08a233fe3c7cb9997f2041d20a40fb799da234cda10625",
+   "previewSha256": "3896e9d6b7c1b40faccb042a4573c0bdc778dad621ec78d74a8ee6f143afcf63",
+   "author": "Irfan Muhammad"
+  },
+  "sign": {
+   "title": "VulcanSphere · Jakarta MRT Blok A MRT Station signage",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Blok_A_MRT_Station_signage.jpg",
+   "publication": "25 March 2019, 18:52:31",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_Blok_A_MRT_Station_signage.jpg",
+   "sha256": "3b2647ac71ea4d64f1c27f2e3a0ac6827f5703c6c0aa26003734e6e705b7b4cb",
+   "previewSha256": "3361dd255aba749ad85e8ac46cfb271cb6c316133cb7c6f4669956244af7c075",
+   "author": "VulcanSphere"
+  },
+  "doors": {
+   "title": "VulcanSphere · Jakarta MRT train stopping at Blok A MRT Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_train_stopping_at_Blok_A_MRT_Station.jpg",
+   "publication": "25 March 2019, 18:51:21",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_train_stopping_at_Blok_A_MRT_Station.jpg",
+   "sha256": "b619cb0d04a0947d59eddd5e8609f95b81a60df36a7c9afaac01114ebb8dcaf0",
+   "previewSha256": "3dbfb50bca01f799749ed318e22d36bee9d5f1baaac01d50375df71b6ddc2397",
+   "author": "VulcanSphere"
+  },
+  "train": {
+   "title": "Irfantraveller21 · MRT Train at Blok A station",
+   "url": "https://commons.wikimedia.org/wiki/File:MRT_Train_at_Blok_A_station.jpg",
+   "publication": "18 January 2021, 13:39:51",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/MRT_Train_at_Blok_A_station.jpg",
+   "sha256": "6d392e4b612a3547fd2da015d9cc25d8afade318551883cb144d017d555a8942",
+   "previewSha256": "9a2ce7945e5c860929c903a34e50c400ea5b57a9505f18cd4d7928d8d568f5cb",
+   "author": "Irfantraveller21"
+  }
+ },
+ "parameters": [
+  {
+   "name": "Station identity",
+   "classification": "Official design specification",
+   "value": "Blok A · SBLA · elevated CP103",
+   "limit": "Historic lettering from the photographs. The separate synthetic service retains Blok A VISA.",
+   "sources": [
+    "profile",
+    "contract",
+    "sign"
+   ]
+  },
+  {
+   "name": "Registration",
+   "classification": "Secondary-source specification",
+   "value": "166.50 × 22.67 m · 5.79° east of north",
+   "limit": "Mapped outline and centroid. The track axis is 5.91°. The station node and the two boarding positions are independent.",
+   "sources": [
+    "osm"
+   ]
+  },
+  {
+   "name": "End elevation",
+   "classification": "Photo-derived estimate",
+   "value": "Pale returns, recessed track throat, silver louvres, raised white letters, canopy and dark pier wraps",
+   "limit": "The 2025 photograph shows one end. Handedness and repetition at the other end remain provisional.",
+   "sources": [
+    "street",
+    "front"
+   ]
+  },
+  {
+   "name": "Screens and floors",
+   "classification": "Official design specification",
+   "value": "Bamboo basket motif, light grey, yellow and cream, square floor pattern",
+   "limit": "Operator design language. Panel spacing, specific weave and coverage are interpretations.",
+   "sources": [
+    "profile",
+    "platform"
+   ]
+  },
+  {
+   "name": "Roof form",
+   "classification": "Photo-derived estimate",
+   "value": "White trusses and long suspended lights over two side platforms",
+   "limit": "Arch shape, outer sheet and spacing are inferred. No matched roof plan.",
+   "sources": [
+    "platform",
+    "train",
+    "engineering"
+   ]
+  },
+  {
+   "name": "Vertical geometry",
+   "classification": "Illustrative assumption",
+   "value": "Platform 16.30 m, crown 25.45 m, canopy 129 m",
+   "limit": "Local display datum shared with Haji Nawi. No surveyed elevations or construction dimensions.",
+   "sources": [
+    "kit"
+   ]
+  },
+  {
+   "name": "Access",
+   "classification": "Secondary-source specification",
+   "value": "A–D and two elevator locations",
+   "limit": "B and C stairs have conveying tags. Stair direction, landings, entrance attribution, width and roof detail are visual estimates. No verified transfers.",
+   "sources": [
+    "osm",
+    "street"
+   ]
+  },
+  {
+   "name": "Track and platform",
+   "classification": "Illustrative assumption",
+   "value": "Continuous fitted JIRE section, 15.20 m rail level at the station",
+   "limit": "Spacing, supports, power supply and platform doors are illustrative. D48 motion follows the synthetic service.",
+   "sources": [
+    "kit",
+    "train",
+    "doors",
+    "approach"
+   ]
+  },
+  {
+   "name": "Unresolved",
+   "classification": "Unknown",
+   "value": "No licensed as-built model, dimensioned final drawings or calibrated image set established",
+   "limit": "Design scope alone gives no dimensions. Unmatched aerial, both side elevations and entrance details remain open.",
+   "sources": [
+    "drawings",
+    "engineering",
+    "contract"
+   ]
+  }
+ ]
+}
