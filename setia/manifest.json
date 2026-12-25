@@ -1,0 +1,204 @@
+[
+ {
+  "key": "setia",
+  "version": "ST-02",
+  "label": "Setiabudi Astra",
+  "mode": "MRT",
+  "tile": "jakpus",
+  "body": "n6196107721",
+  "theta": 1.2255702007504181,
+  "x": -644.8599285550237,
+  "z": 2813.5886022000373,
+  "lon": 106.8216945,
+  "lat": -6.2090648,
+  "footprint": [
+   [
+    -100.0,
+    -9.7
+   ],
+   [
+    100.0,
+    -9.7
+   ],
+   [
+    100.0,
+    9.7
+   ],
+   [
+    -100.0,
+    9.7
+   ],
+   [
+    -100.0,
+    -9.7
+   ]
+  ],
+  "footprintSource": "Published 200 x 19.4 m box centred on the station node and bowed with the mapped tracks. No mapped outline.",
+  "length": 200.0,
+  "width": 19.4,
+  "platformZ": -16.6,
+  "rail": -17.7,
+  "concourse": -10.8,
+  "crown": 4.45,
+  "edge": 1.75,
+  "spacing": 7.298,
+  "bow": [
+   -0.5806241123275417,
+   0.0017982292953438767,
+   0.000749738776246934
+  ],
+  "bowResidualM": 0.7710760618022476,
+  "mappedHalfSpacingM": [
+   7.1829039010795395,
+   7.476637878432877
+  ],
+  "stairs": [],
+  "stairGates": [],
+  "access": {},
+  "walks": {},
+  "gates": {
+   "A": [
+    -66.01971007992537,
+    30.758649530026993
+   ],
+   "B": [
+    15.614380094592505,
+    28.30262895505961
+   ],
+   "C": [
+    -95.56031321362947,
+    -24.169235175952714
+   ],
+   "D": [
+    48.534363137551466,
+    -26.967560666887913
+   ]
+  },
+  "gateIDs": {
+   "B": "n9676624767",
+   "D": "n10121357648",
+   "C": "n10121357650",
+   "A": "n10121357652"
+  },
+  "heading": {
+   "A": -1,
+   "B": 1,
+   "C": -1,
+   "D": -1
+  },
+  "headingWays": {
+   "A": "w1263586457",
+   "B": "w1263586461",
+   "C": "w1263520663",
+   "D": "w1263520667"
+  },
+  "lifts": [
+   [
+    -31.207352063860966,
+    28.2238698139725
+   ],
+   [
+    -59.68709443151265,
+    -27.039930049810692
+   ]
+  ],
+  "liftIDs": {
+   "AB": "n10121357651",
+   "CD": "n10121357649"
+  },
+  "liftHousing": {
+   "AB": {
+    "id": "ov_73e2a3ef62",
+    "source": "gob",
+    "rect": [
+     -29.629477952210006,
+     -24.004230051848666,
+     26.83617907819413,
+     30.93858436234439
+    ]
+   },
+   "CD": {
+    "id": "ov_2dfa84a7d2",
+    "source": "gob",
+    "rect": [
+     -59.06138735126913,
+     -53.28330362398142,
+     -29.25147210253685,
+     -25.260411004392243
+    ]
+   }
+  },
+  "unresolvedFootprint": {
+   "id": "ov_5191f8a47c",
+   "source": "ms",
+   "rect": [
+    -59.84841173701255,
+    -55.63466226685663,
+    33.39481084832191,
+    38.5495592719481
+   ]
+  },
+  "hold": [
+   "No published platform or concourse level found. Bendungan Hilir levels are borrowed",
+   "Subsurface outline unverified",
+   "Illustrative rail height, platform edges and room layout",
+   "Passages between gates, lifts and concourse are inferred"
+  ],
+  "tracks": [
+   "w485764779",
+   "w512998833"
+  ],
+  "stops": {
+   "n3859689032": {
+    "ref": "1",
+    "track": "w485764779",
+    "local": [
+     -0.32184694600146413,
+     6.188232373385961
+    ]
+   },
+   "n6124539277": {
+    "ref": "2",
+    "track": "w512998833",
+    "local": [
+     -0.6105174632941526,
+     -8.170097910387563
+    ]
+   }
+  },
+  "nodeOffset": [
+   0.0,
+   0.0
+  ],
+  "stopMidpointOffsetM": 1.0951135099244063,
+  "axisErrorDeg": 1.9806366222841376,
+  "trackBearingsDeg": [
+   21.395434927721965,
+   21.76063662228414
+  ],
+  "source": "source-register.md",
+  "asset": "setia-detail.glb",
+  "sha256": "dd28a28e9cbb4b222eab18b59e7bc773633c09f6c68ae842e1ad6a5bf931e6e8",
+  "bytes": 11549324,
+  "triangles": 211248,
+  "contextLOD": {
+   "asset": "setia-context.glb",
+   "sha256": "aead3ee1f788d31b5e74235d1f616aa6d4e1cf9ecf54ac4a87979c0f75912125",
+   "bytes": 8792048,
+   "triangles": 165156
+  },
+  "city": {
+   "asset": "setia-city.glb",
+   "sha256": "08a36daf302b9961e158aa15f30d5a1b8d7196e680becc786e06d79ccc356fc5",
+   "bytes": 9641168,
+   "triangles": 172240
+  },
+  "link": {
+   "asset": "setia-link.glb",
+   "sha256": "0c98cee0b56bb7b54e52d3dcad85825aa3616bf05db5bb5ad12fb63cc04720a5",
+   "bytes": 13336948,
+   "triangles": 242072
+  },
+  "geometryOnly": true
+ }
+]
