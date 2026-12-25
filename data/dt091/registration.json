@@ -1,0 +1,1047 @@
+{
+ "schema": "jaksim-ground-registration-1",
+ "made": "24 December 2026",
+ "elevationSha256": "abf3151b3ad00ee7000c6bd1954886fb7932c8c783e2e50f4ad126b70ec2d62b",
+ "registrySha256": "952f6d15e6cdeef0a487678d4650ed168713e8e1ef35bf2f2079cbc33fcb6155",
+ "rule": "The model file is never changed. The ground view lifts the holder of the model by yM. Without this table a station stands at y 0, as in the flat city.",
+ "stations": [
+  {
+   "id": "lebak",
+   "name": "Lebak Bulus",
+   "type": "elevated",
+   "asset": "lebak:station",
+   "assetSha256": "a03e14f5e24d8be9e0e9a1fc964f4b837dd2f831dc4799045e7559504fc31d51",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -5819.787,
+    "y": 0,
+    "z": 11682.685,
+    "theta": 0,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 39.87282771583586,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": 12.45,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": 11.35,
+    "lineM": 11.35,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.07,
+    "turnDeg": 1.04
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "mapped or fitted outline",
+    "sizeM": [
+     207.9,
+     41.7
+    ],
+    "groundM": [
+     39.21,
+     40.7
+    ],
+    "stepM": [
+     -0.66,
+     0.83
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 39.25,
+     "stepM": -0.62
+    },
+    {
+     "letter": "B",
+     "groundM": 40.41,
+     "stepM": 0.54
+    },
+    {
+     "letter": "C",
+     "groundM": 40.64,
+     "stepM": 0.76
+    },
+    {
+     "letter": "D",
+     "groundM": 39.44,
+     "stepM": -0.44
+    },
+    {
+     "letter": "E",
+     "groundM": 39.67,
+     "stepM": -0.2
+    },
+    {
+     "letter": "F",
+     "groundM": 40.16,
+     "stepM": 0.29
+    },
+    {
+     "letter": null,
+     "groundM": 40.12,
+     "stepM": 0.25
+    }
+   ]
+  },
+  {
+   "id": "fatmawati",
+   "name": "Fatmawati",
+   "type": "elevated",
+   "asset": "fatmawati:station",
+   "assetSha256": "18a74ec8876e58a539c24d51824e23551641d523fb7d9408d0e297e256b3e912",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -3880.944,
+    "y": 0,
+    "z": 12035.686,
+    "theta": -0.0076947929075674715,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 37.1296119061218,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": 25.6,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": 24.5,
+    "lineM": 24.5,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 1.74,
+    "turnDeg": 0.01
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "mapped or fitted outline",
+    "sizeM": [
+     185.6,
+     23.6
+    ],
+    "groundM": [
+     36.98,
+     38.04
+    ],
+    "stepM": [
+     -0.15,
+     0.91
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 37.55,
+     "stepM": 0.42
+    },
+    {
+     "letter": "B",
+     "groundM": 37.46,
+     "stepM": 0.33
+    },
+    {
+     "letter": "C",
+     "groundM": 37.41,
+     "stepM": 0.28
+    },
+    {
+     "letter": "D",
+     "groundM": 37.18,
+     "stepM": 0.05
+    }
+   ]
+  },
+  {
+   "id": "cipete",
+   "name": "Cipete Raya Tuku",
+   "type": "elevated",
+   "asset": "cipete:station",
+   "assetSha256": "d57c59babe385c44d5a0ee7d21f72983634379d43b2332e425ed11b3a058a236",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -3343.668,
+    "y": 0,
+    "z": 10480.708,
+    "theta": 1.2969541671569864,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 34.10971729935947,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": 16.3,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": 15.2,
+    "lineM": 15.2,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.0,
+    "turnDeg": 0.0
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "mapped or fitted outline",
+    "sizeM": [
+     176.4,
+     25.8
+    ],
+    "groundM": [
+     32.65,
+     35.43
+    ],
+    "stepM": [
+     -1.46,
+     1.33
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 33.54,
+     "stepM": -0.57
+    },
+    {
+     "letter": "B",
+     "groundM": 34.57,
+     "stepM": 0.46
+    },
+    {
+     "letter": "C",
+     "groundM": 34.84,
+     "stepM": 0.73
+    },
+    {
+     "letter": "D",
+     "groundM": 33.74,
+     "stepM": -0.37
+    },
+    {
+     "letter": "E",
+     "groundM": 33.86,
+     "stepM": -0.25
+    },
+    {
+     "letter": "F",
+     "groundM": 34.81,
+     "stepM": 0.7
+    }
+   ]
+  },
+  {
+   "id": "nawi",
+   "name": "Haji Nawi",
+   "type": "elevated",
+   "asset": "nawi:station",
+   "assetSha256": "788106376b4a0794aeb62014ebb78e798c72c2e6e14b5bf0f74cdfed22c7f925",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -3341.318,
+    "y": 0,
+    "z": 9181.082,
+    "theta": 1.514596724880679,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 32.21984372856971,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": 16.3,
+    "status": "illustrative assumption"
+   },
+   "rail": {
+    "registryM": 15.2,
+    "lineM": 15.2,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.0,
+    "turnDeg": 0.0
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "mapped or fitted outline",
+    "sizeM": [
+     167.2,
+     24.9
+    ],
+    "groundM": [
+     31.94,
+     32.58
+    ],
+    "stepM": [
+     -0.28,
+     0.36
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 32.19,
+     "stepM": -0.02
+    },
+    {
+     "letter": "B",
+     "groundM": 32.07,
+     "stepM": -0.15
+    },
+    {
+     "letter": "C",
+     "groundM": 32.34,
+     "stepM": 0.12
+    },
+    {
+     "letter": "D",
+     "groundM": 32.3,
+     "stepM": 0.08
+    },
+    {
+     "letter": "E",
+     "groundM": 32.39,
+     "stepM": 0.17
+    }
+   ]
+  },
+  {
+   "id": "bloka",
+   "name": "Blok A",
+   "type": "elevated",
+   "asset": "bloka:station",
+   "assetSha256": "5147c6137f4463c04382da6dc8f84a5452ed654c412d644de34041b3bb2c1805",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -3361.76,
+    "y": 0,
+    "z": 7977.882,
+    "theta": 1.4697417631044247,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 31.257997690092065,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": 16.3,
+    "status": "illustrative assumption"
+   },
+   "rail": {
+    "registryM": 15.2,
+    "lineM": 15.2,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.0,
+    "turnDeg": 0.0
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "mapped or fitted outline",
+    "sizeM": [
+     166.5,
+     22.7
+    ],
+    "groundM": [
+     30.91,
+     31.56
+    ],
+    "stepM": [
+     -0.35,
+     0.31
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 31.48,
+     "stepM": 0.22
+    },
+    {
+     "letter": "B",
+     "groundM": 31.07,
+     "stepM": -0.18
+    },
+    {
+     "letter": "C",
+     "groundM": 31.26,
+     "stepM": -0.0
+    },
+    {
+     "letter": "D",
+     "groundM": 31.12,
+     "stepM": -0.13
+    }
+   ]
+  },
+  {
+   "id": "blokm",
+   "name": "Blok M BCA",
+   "type": "elevated",
+   "asset": "blokm:station",
+   "assetSha256": "fe57be2b35b51ccd09c124f52dfe2e920dc1f60aa2cbd7732f025d97483f84d3",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -3254.058,
+    "y": 0,
+    "z": 6745.505,
+    "theta": 1.5666075365901102,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 28.524902905432693,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": 14,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": 12.9,
+    "lineM": 12.9,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.0,
+    "turnDeg": 0.0
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "mapped or fitted outline",
+    "sizeM": [
+     178.2,
+     31.9
+    ],
+    "groundM": [
+     27.82,
+     28.77
+    ],
+    "stepM": [
+     -0.71,
+     0.25
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 28.55,
+     "stepM": 0.02
+    },
+    {
+     "letter": "D",
+     "groundM": 28.34,
+     "stepM": -0.19
+    },
+    {
+     "letter": "E",
+     "groundM": 26.99,
+     "stepM": -1.53
+    },
+    {
+     "letter": "F",
+     "groundM": 27.58,
+     "stepM": -0.94
+    },
+    {
+     "letter": null,
+     "groundM": 28.68,
+     "stepM": 0.16
+    },
+    {
+     "letter": null,
+     "groundM": 28.65,
+     "stepM": 0.12
+    },
+    {
+     "letter": null,
+     "groundM": 28.57,
+     "stepM": 0.04
+    }
+   ]
+  },
+  {
+   "id": "asean",
+   "name": "ASEAN",
+   "type": "elevated",
+   "asset": "asean:station",
+   "assetSha256": "9162caf7963f669e013cb0eb99d32ce6bdb87d366368e1c065d6ae0b8d7ce298",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -3217.909,
+    "y": 0,
+    "z": 6089.749,
+    "theta": 1.5734143206728881,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 26.706288054957827,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": 14,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": 12.9,
+    "lineM": 12.9,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.0,
+    "turnDeg": 0.0
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "mapped or fitted outline",
+    "sizeM": [
+     163.9,
+     25.0
+    ],
+    "groundM": [
+     26.0,
+     26.88
+    ],
+    "stepM": [
+     -0.71,
+     0.18
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 26.82,
+     "stepM": 0.11
+    },
+    {
+     "letter": "B",
+     "groundM": 26.45,
+     "stepM": -0.26
+    },
+    {
+     "letter": "C",
+     "groundM": 26.23,
+     "stepM": -0.47
+    }
+   ]
+  },
+  {
+   "id": "senayan",
+   "name": "Senayan Mastercard",
+   "type": "underground",
+   "asset": "senayan:station",
+   "assetSha256": "2301b260a9c75d3bac45138188181b9cda85606e5cab2d72513d58f6a1fd9a1b",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -2769.979,
+    "y": 0,
+    "z": 4767.31,
+    "theta": 0.6703809656910219,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 17.20749001354304,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": -14,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": -15.1,
+    "lineM": -15.1,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.0,
+    "turnDeg": 0.0
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "Design rectangle centred on station node. No mapped station outline.",
+    "sizeM": [
+     200.0,
+     19.0
+    ],
+    "groundM": [
+     17.01,
+     17.32
+    ],
+    "stepM": [
+     -0.19,
+     0.11
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 17.46,
+     "stepM": 0.25
+    },
+    {
+     "letter": "B",
+     "groundM": 17.37,
+     "stepM": 0.17
+    },
+    {
+     "letter": "C",
+     "groundM": 16.78,
+     "stepM": -0.42
+    },
+    {
+     "letter": "D",
+     "groundM": 17.0,
+     "stepM": -0.21
+    }
+   ]
+  },
+  {
+   "id": "istora",
+   "name": "Istora Mandiri",
+   "type": "underground",
+   "asset": "istora:station",
+   "assetSha256": "7c19bddf56e84bbb42cdd8a2f42b79d193b10fc3f3a5a66d91ac01be97dfc4c7",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -2091.524,
+    "y": 0,
+    "z": 4287.009,
+    "theta": 0.6134832320760069,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 16.225511412799662,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": -15,
+    "status": "illustrative assumption"
+   },
+   "rail": {
+    "registryM": -16.1,
+    "lineM": -16.1,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.0,
+    "turnDeg": 0.0
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "Design rectangle centred on station node. No mapped station outline.",
+    "sizeM": [
+     220.0,
+     20.0
+    ],
+    "groundM": [
+     15.84,
+     16.27
+    ],
+    "stepM": [
+     -0.39,
+     0.05
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 16.09,
+     "stepM": -0.14
+    },
+    {
+     "letter": "B",
+     "groundM": 16.13,
+     "stepM": -0.1
+    },
+    {
+     "letter": "C",
+     "groundM": 16.16,
+     "stepM": -0.07
+    },
+    {
+     "letter": "D",
+     "groundM": 15.93,
+     "stepM": -0.3
+    }
+   ]
+  },
+  {
+   "id": "benhil",
+   "name": "Bendungan Hilir",
+   "type": "underground",
+   "asset": "benhil:station",
+   "assetSha256": "ffa1df23fa9d9ffa47257ac9f8ffda97b0412a3adff1a3598ab6c2887010d505",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -1059.449,
+    "y": 0,
+    "z": 3472.776,
+    "theta": 0.7120943348136864,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 13.526992037575218,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": -16.6,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": -17.7,
+    "lineM": -17.7,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.53,
+    "turnDeg": 0.06
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "Published 200 x 19.3 m box centred on the station node and bowed with the mapped tracks. No mapped outline.",
+    "sizeM": [
+     200.0,
+     19.3
+    ],
+    "groundM": [
+     11.85,
+     14.67
+    ],
+    "stepM": [
+     -1.67,
+     1.14
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 12.41,
+     "stepM": -1.12
+    },
+    {
+     "letter": "B",
+     "groundM": 13.9,
+     "stepM": 0.37
+    },
+    {
+     "letter": "C",
+     "groundM": 13.09,
+     "stepM": -0.44
+    }
+   ]
+  },
+  {
+   "id": "setia",
+   "name": "Setiabudi Astra",
+   "type": "underground",
+   "asset": "setia:station",
+   "assetSha256": "08a36daf302b9961e158aa15f30d5a1b8d7196e680becc786e06d79ccc356fc5",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -644.86,
+    "y": 0,
+    "z": 2813.589,
+    "theta": 1.2255702007504181,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 11.975284946559123,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": -16.6,
+    "status": "illustrative assumption"
+   },
+   "rail": {
+    "registryM": -17.7,
+    "lineM": -17.7,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.58,
+    "turnDeg": 0.0
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "Published 200 x 19.4 m box centred on the station node and bowed with the mapped tracks. No mapped outline.",
+    "sizeM": [
+     200.0,
+     19.4
+    ],
+    "groundM": [
+     11.6,
+     12.83
+    ],
+    "stepM": [
+     -0.37,
+     0.86
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 12.42,
+     "stepM": 0.45
+    },
+    {
+     "letter": "B",
+     "groundM": 11.98,
+     "stepM": 0.0
+    },
+    {
+     "letter": "C",
+     "groundM": 12.81,
+     "stepM": 0.83
+    },
+    {
+     "letter": "D",
+     "groundM": 11.81,
+     "stepM": -0.17
+    }
+   ]
+  },
+  {
+   "id": "dukuh",
+   "name": "Dukuh Atas BNI",
+   "type": "underground",
+   "asset": "dukuh:station",
+   "assetSha256": "0c3f178aaa216bcd748e0f98b338a4df3b82aec31281641f32856aa49d12e54e",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -523.84,
+    "y": 0,
+    "z": 1899.241,
+    "theta": 1.3896311504378853,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 6.768590709759348,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": -24,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": -25.1,
+    "lineM": -25.1,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.17,
+    "turnDeg": 0.16
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "Published 200 x 20 m box centred on the station node and bowed with the mapped tracks. No mapped outline.",
+    "sizeM": [
+     200.0,
+     20.0
+    ],
+    "groundM": [
+     6.61,
+     8.33
+    ],
+    "stepM": [
+     -0.16,
+     1.56
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 8.55,
+     "stepM": 1.78
+    },
+    {
+     "letter": "B",
+     "groundM": 7.1,
+     "stepM": 0.33
+    },
+    {
+     "letter": "C",
+     "groundM": 6.55,
+     "stepM": -0.21
+    },
+    {
+     "letter": "D",
+     "groundM": 8.55,
+     "stepM": 1.78
+    },
+    {
+     "letter": "E",
+     "groundM": 6.8,
+     "stepM": 0.03
+    }
+   ]
+  },
+  {
+   "id": "hi",
+   "name": "Bundaran HI Bank Jakarta",
+   "type": "underground",
+   "asset": "hi:station",
+   "assetSha256": "dce3fae72329e59f7d764f7e7143917eb8d12fa2e349ed4d9353d90bdc970d2a",
+   "original": {
+    "frame": "city metres, y up",
+    "x": -499.448,
+    "y": 0,
+    "z": 911.672,
+    "theta": 1.5791739072044693,
+    "scale": 1,
+    "where": "flat 3D city, kept as it is"
+   },
+   "groundView": {
+    "yM": 6.7157678433279395,
+    "change": "height of the holder only",
+    "basis": "ground estimate at the station point",
+    "status": "derived",
+    "placement": "illustrative",
+    "uncertaintyM": 6,
+    "reference": "m above EGM2008"
+   },
+   "platform": {
+    "aboveStreetM": -18,
+    "status": "officially documented"
+   },
+   "rail": {
+    "registryM": -19.1,
+    "lineM": -19.1,
+    "differenceM": 0.0
+   },
+   "track": {
+    "offCentreM": 0.24,
+    "turnDeg": 0.61
+   },
+   "registryDifferenceM": 0.0,
+   "footprint": {
+    "source": "Published 400 x 20 m box. 210 m hold the platform; 190 m south of it hold the published scissors crossover. No mapped outline.",
+    "sizeM": [
+     210.0,
+     20.0
+    ],
+    "groundM": [
+     6.25,
+     6.73
+    ],
+    "stepM": [
+     -0.47,
+     0.02
+    ]
+   },
+   "entrances": [
+    {
+     "letter": "A",
+     "groundM": 6.51,
+     "stepM": -0.21
+    },
+    {
+     "letter": "B",
+     "groundM": 6.52,
+     "stepM": -0.2
+    },
+    {
+     "letter": "C",
+     "groundM": 6.59,
+     "stepM": -0.12
+    },
+    {
+     "letter": "D",
+     "groundM": 6.72,
+     "stepM": 0.0
+    },
+    {
+     "letter": "E",
+     "groundM": 6.58,
+     "stepM": -0.13
+    },
+    {
+     "letter": "F",
+     "groundM": 6.31,
+     "stepM": -0.4
+    }
+   ]
+  }
+ ]
+}

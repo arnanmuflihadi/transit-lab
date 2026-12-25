@@ -1,0 +1,98 @@
+{
+  "quick": {
+    "scenario": {
+      "active_cap": 4,
+      "alignment_mode": "road",
+      "direction": "both",
+      "donor_headway": 2180,
+      "dwell": 20,
+      "end": 79200,
+      "fidelity": "preview",
+      "headway": 1663,
+      "mode": "restructure",
+      "recovery": 60,
+      "schema": 3,
+      "speed": 24,
+      "start": 18000,
+      "threshold": 45,
+      "total_cap": 5,
+      "vertices": [
+        {
+          "id": "G00304",
+          "kind": "existing"
+        },
+        {
+          "id": "B02365P",
+          "kind": "existing"
+        },
+        {
+          "id": "G00242",
+          "kind": "existing"
+        },
+        {
+          "id": "B01733P",
+          "kind": "existing"
+        },
+        {
+          "id": "B01881P",
+          "kind": "existing"
+        }
+      ],
+      "walking_mm_s": 1200
+    },
+    "hash": "e55a8bb2cf686bf30687079ef8a7efce1fe533a834c474184cf09f838a4f8aa1",
+    "archiveDigest": "bd10b17b8bb253865225491e31b14f54a32bdd7d66d97f671ecdd8457ccdc1a2",
+    "phases": [
+      0
+    ]
+  },
+  "research": {
+    "scenario": {
+      "active_cap": 4,
+      "alignment_mode": "road",
+      "direction": "both",
+      "donor_headway": 2180,
+      "dwell": 20,
+      "end": 79200,
+      "fidelity": "science",
+      "headway": 1723,
+      "mode": "restructure",
+      "recovery": 60,
+      "schema": 3,
+      "speed": 24,
+      "start": 18000,
+      "threshold": 45,
+      "total_cap": 5,
+      "vertices": [
+        {
+          "id": "G00304",
+          "kind": "existing"
+        },
+        {
+          "id": "B02365P",
+          "kind": "existing"
+        },
+        {
+          "id": "G00242",
+          "kind": "existing"
+        },
+        {
+          "id": "B01733P",
+          "kind": "existing"
+        },
+        {
+          "id": "B01881P",
+          "kind": "existing"
+        }
+      ],
+      "walking_mm_s": 1200
+    },
+    "hash": "e85fee4d0eacbbc5de4f00b78d06bf1ba1cc97316a0438dcaccdcfe9703cbe7b",
+    "archiveDigest": "e898a6e42f5a06944c8bebf004453e2061bc1826d747461dd4de6cdc0e876e03",
+    "phases": [
+      0,
+      1,
+      2
+    ]
+  }
+}

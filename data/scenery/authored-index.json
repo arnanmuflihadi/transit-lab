@@ -1,0 +1,218 @@
+[
+  {
+    "id": "monas",
+    "lon": 106.827168,
+    "lat": -6.175406,
+    "radius": 135,
+    "features": [
+      {
+        "index": 32201,
+        "id": "w1159084257",
+        "name": "Monumen Nasional",
+        "triangles": 2924
+      }
+    ],
+    "triangles": 2924
+  },
+  {
+    "id": "bundaran",
+    "lon": 106.82312,
+    "lat": -6.1949,
+    "radius": 68,
+    "features": [
+      {
+        "index": 120735,
+        "id": "",
+        "name": "Monumen Selamat Datang",
+        "triangles": 8548
+      }
+    ],
+    "triangles": 8548
+  },
+  {
+    "id": "istiqlal",
+    "lon": 106.8314,
+    "lat": -6.1701,
+    "radius": 145,
+    "features": [
+      {
+        "index": 33751,
+        "id": "r9627236",
+        "name": "Masjid Istiqlal",
+        "triangles": 1886
+      }
+    ],
+    "triangles": 1886
+  },
+  {
+    "id": "grogol",
+    "lon": 106.7892,
+    "lat": -6.1677,
+    "radius": 245,
+    "features": [
+      {
+        "index": 44361,
+        "id": "w518483244",
+        "name": "Universitas Trisakti · Paviliun J (Kantin & UKM)",
+        "triangles": 260
+      },
+      {
+        "index": 44362,
+        "id": "w518483245",
+        "name": "Universitas Trisakti · Paviliun X (Koperasi & UKM)",
+        "triangles": 260
+      },
+      {
+        "index": 44363,
+        "id": "w518483246",
+        "name": "Universitas Trisakti · Masjid Asy-Syuhada (Gedung U)",
+        "triangles": 776
+      },
+      {
+        "index": 44364,
+        "id": "w518483247",
+        "name": "Universitas Trisakti · Paviliun W (Kantin Tengah)",
+        "triangles": 260
+      },
+      {
+        "index": 44365,
+        "id": "w518483249",
+        "name": "Universitas Trisakti · Gedung S (Hendriawan Sie / FEB)",
+        "triangles": 1668
+      },
+      {
+        "index": 44366,
+        "id": "w518483250",
+        "name": "Universitas Trisakti · Gedung M (Dr. Sjarif Thajeb)",
+        "triangles": 6708
+      },
+      {
+        "index": 44367,
+        "id": "w518483251",
+        "name": "Universitas Trisakti · Gedung N (Sayap Kuliah FEB)",
+        "triangles": 452
+      },
+      {
+        "index": 44368,
+        "id": "w518483252",
+        "name": "Universitas Trisakti · Gedung O (Sayap Kuliah FEB)",
+        "triangles": 476
+      },
+      {
+        "index": 44369,
+        "id": "w518483253",
+        "name": "Universitas Trisakti · Gedung P (Sayap Kuliah FEB)",
+        "triangles": 476
+      },
+      {
+        "index": 44370,
+        "id": "w518483254",
+        "name": "Universitas Trisakti · Gedung H, I, K (FH / FEB / FALTL)",
+        "triangles": 2020
+      },
+      {
+        "index": 44371,
+        "id": "w518483255",
+        "name": "Universitas Trisakti · Gedung F & G (Hery Hartanto / FTI)",
+        "triangles": 1252
+      },
+      {
+        "index": 44372,
+        "id": "w518483257",
+        "name": "Universitas Trisakti · Gedung A2",
+        "triangles": 452
+      },
+      {
+        "index": 44373,
+        "id": "w518483258",
+        "name": "Universitas Trisakti · Gedung A1",
+        "triangles": 452
+      },
+      {
+        "index": 44374,
+        "id": "w518483259",
+        "name": "Universitas Trisakti · GEMA (Gelanggang Mahasiswa / Gedung T)",
+        "triangles": 1240
+      },
+      {
+        "index": 44375,
+        "id": "w518483260",
+        "name": "Universitas Trisakti · Gedung C (Elang Mulia Lesmana / FTSP)",
+        "triangles": 1124
+      },
+      {
+        "index": 44376,
+        "id": "w518483261",
+        "name": "Universitas Trisakti · Gedung E (FTI)",
+        "triangles": 148
+      },
+      {
+        "index": 44382,
+        "id": "w519523107",
+        "name": "Universitas Trisakti · Gedung R (Sekretariat & Kuliah)",
+        "triangles": 668
+      },
+      {
+        "index": 44383,
+        "id": "w519523108",
+        "name": "Universitas Trisakti · Gedung L (Sayap Barat Daya)",
+        "triangles": 884
+      }
+    ],
+    "triangles": 19576
+  },
+  {
+    "id": "blok-m",
+    "lon": 106.7993,
+    "lat": -6.24493,
+    "radius": 240,
+    "features": [
+      {
+        "index": 74157,
+        "id": "w516775426",
+        "name": "Blok M Square",
+        "triangles": 224
+      },
+      {
+        "index": 75933,
+        "id": "w539176312",
+        "name": "Blok M Hub & Terminal Blok M",
+        "triangles": 782
+      },
+      {
+        "index": 76125,
+        "id": "w661773063",
+        "name": "Stasiun MRT Blok M BCA",
+        "triangles": 1228
+      }
+    ],
+    "triangles": 2234
+  },
+  {
+    "id": "csw",
+    "lon": 106.798525,
+    "lat": -6.240327,
+    "radius": 145,
+    "features": [
+      {
+        "index": 72774,
+        "id": "r16738416",
+        "name": "Simpang Temu CSW (Cakra Selaras Wahana)",
+        "triangles": 15364
+      },
+      {
+        "index": 76124,
+        "id": "w661773062",
+        "name": "Stasiun MRT ASEAN",
+        "triangles": 274
+      },
+      {
+        "index": 76139,
+        "id": "w1225902150",
+        "name": "Halte TransJakarta CSW 1 (Koridor 13)",
+        "triangles": 1068
+      }
+    ],
+    "triangles": 16706
+  }
+]

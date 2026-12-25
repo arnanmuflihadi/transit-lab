@@ -1,0 +1,104 @@
+{
+ "schema": "jaksim-zone-squares-index-1",
+ "madeFrom": [
+  {
+   "jurisdiction": "dki",
+   "version": "2022",
+   "sha256": "a26acad01d8b1b296300858886c5bdc73ae0deae22a5b7fc2bd7f10cce55892e",
+   "attribution": "Zoning map: Pemerintah Provinsi DKI Jakarta, Pergub 31/2022",
+   "permission": {
+    "grantedBy": "Decision of the project owner. Not a written permission from the city",
+    "reference": "Owner, 24 December 2026: public government data is free to use",
+    "date": "2026-12-24",
+    "analysis": true,
+    "display": true,
+    "redistribution": false
+   }
+  },
+  {
+   "jurisdiction": "tangsel",
+   "version": "2022",
+   "sha256": "2b8ff7bd33d3b286298606084d9af608bc46263685cf764933c4a97c8116a3e0",
+   "attribution": "Zoning map: Pemerintah Kota Tangerang Selatan, Perwal 118/2022, by GISTARU",
+   "permission": {
+    "grantedBy": "Decision of the project owner. Not a written permission from the city",
+    "reference": "Owner, 24 December 2026: public government data is free to use",
+    "date": "2026-12-24",
+    "analysis": true,
+    "display": true,
+    "redistribution": false
+   }
+  }
+ ],
+ "people": "7dd93f93259cc9513301cc0a3a41e8881584dde92a863bf6c6766618278a0dcf",
+ "sha256": "5d6017d84542b44fde980776a6f46f04f203993bd3d2635afa665e1751cba8f8",
+ "bytes": 539853,
+ "mayBePublished": false,
+ "disputed": {
+  "pairs": [
+   [
+    "dki/rdtr/2022/85371",
+    "dki/rdtr/2022/86815",
+    3814.6
+   ],
+   [
+    "dki/rdtr/2022/85560",
+    "dki/rdtr/2022/86815",
+    1819.2
+   ],
+   [
+    "dki/rdtr/2022/7889",
+    "dki/rdtr/2022/9165",
+    215.7
+   ],
+   [
+    "dki/rdtr/2022/85397",
+    "dki/rdtr/2022/86815",
+    203.2
+   ],
+   [
+    "dki/rdtr/2022/85561",
+    "dki/rdtr/2022/86815",
+    103.0
+   ],
+   [
+    "dki/rdtr/2022/78946",
+    "dki/rdtr/2022/84310",
+    64.8
+   ],
+   [
+    "dki/rdtr/2022/103144",
+    "tangsel/rdtr/2022/4136",
+    38.2
+   ],
+   [
+    "dki/rdtr/2022/85551",
+    "dki/rdtr/2022/86815",
+    20.8
+   ],
+   [
+    "dki/rdtr/2022/103144",
+    "tangsel/rdtr/2022/4578",
+    13.3
+   ],
+   [
+    "dki/rdtr/2022/8835",
+    "dki/rdtr/2022/9023",
+    7.4
+   ],
+   [
+    "dki/rdtr/2022/8923",
+    "dki/rdtr/2022/9025",
+    3.6
+   ],
+   [
+    "dki/rdtr/2022/6111",
+    "dki/rdtr/2022/6759",
+    1.1
+   ]
+  ],
+  "landM2": 6304.8
+ },
+ "squares": 36813,
+ "classes": 203
+}
