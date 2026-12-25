@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "sha256": "19457b0f84e285a7a7e891a249269b580aaaf6f9aaa9ac22310c9633e808db11",
+  "ts": "2026-12-05T04:52:30.000Z",
+  "slab": [
+    -4450,
+    -1985,
+    1185,
+    7150
+  ],
+  "wind": {
+    "gw": 353,
+    "gh": 571,
+    "nd": 8,
+    "scale": 1.75
+  },
+  "pbr": {
+    "wall": 512,
+    "tile": 256,
+    "water": 256
+  },
+  "cityBakes": {
+    "coreBytesGz": 8752501,
+    "surfBytesGz": 22653293,
+    "maps": {
+      "ao": {
+        "w": 1280,
+        "h": 2075,
+        "format": "r8"
+      },
+      "greenBlur": {
+        "w": 1024,
+        "h": 1660,
+        "format": "r8"
+      },
+      "smog": {
+        "w": 512,
+        "h": 830,
+        "format": "r8"
+      },
+      "lu": {
+        "w": 1024,
+        "h": 1660,
+        "format": "rgba8"
+      },
+      "envSdf": {
+        "w": 1409,
+        "h": 2284,
+        "format": "rgba8",
+        "extra": {
+          "g": 4
+        }
+      },
+      "terrainDem": {
+        "w": 1409,
+        "h": 2284,
+        "format": "rgba8",
+        "extra": {
+          "g": 4,
+          "minASL": 4.3,
+          "maxASL": 26.95,
+          "monasASL": 6.09,
+          "carveMaxM": 1.75
+        }
+      },
+      "surf": {
+        "w": 1879,
+        "h": 3045,
+        "format": "rgba8",
+        "extra": {
+          "g2": 3
+        }
+      },
+      "height": {
+        "w": 1409,
+        "h": 2284,
+        "format": "rgba16f",
+        "extra": {
+          "g4": 4
+        }
+      }
+    }
+  }
+}
