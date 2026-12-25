@@ -1,0 +1,313 @@
+{
+ "station": {
+  "name": "ASEAN",
+  "node": "n4695686975",
+  "lonlat": [
+   106.7984457,
+   -6.2387737
+  ],
+  "axis": 0.36,
+  "footprint": {
+   "id": "w661773062",
+   "ring": [
+    [
+     106.798556,
+     -6.2379518
+    ],
+    [
+     106.7985572,
+     -6.2384081
+    ],
+    [
+     106.7985598,
+     -6.2394342
+    ],
+    [
+     106.7983343,
+     -6.2394348
+    ],
+    [
+     106.7983319,
+     -6.2384058
+    ],
+    [
+     106.7983308,
+     -6.2379524
+    ],
+    [
+     106.798556,
+     -6.2379518
+    ]
+   ],
+   "axis": 179.85,
+   "length": 163.92,
+   "width": 24.96
+  },
+  "tracks": [
+   "w898547116",
+   "w898547118"
+  ],
+  "entrances": [
+   {
+    "id": "n9811053911",
+    "label": "C",
+    "lonlat": [
+     106.7986165,
+     -6.2381814
+    ]
+   },
+   {
+    "id": "n9811053912",
+    "label": "B",
+    "lonlat": [
+     106.7986206,
+     -6.2387011
+    ]
+   },
+   {
+    "id": "n9811053913",
+    "label": "A",
+    "lonlat": [
+     106.7983319,
+     -6.2384058
+    ]
+   }
+  ],
+  "classification": "elevated",
+  "facade": "Natural browns, CSW pedestrian link",
+  "roof": "Profile unverified",
+  "platform": "edge geometry unverified",
+  "published_m": "175 × 21. Platform +14, roof +24.",
+  "photo": {
+   "page": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_ASEAN_dari_Halte_CSW_1.jpg",
+   "use": "link only",
+   "author": "Medelam",
+   "date": "28 November 2024, 20:08:33",
+   "license": "CC BY-SA 4.0"
+  },
+  "uncertainty": "Published scope may differ from OSM. Entrances within 255 m are candidates. Cladding, dimensions and clearances require confirmation."
+ },
+ "sources": {
+  "profile": {
+   "title": "Seratus Institute · Phase 1 station descriptions, section 7 (Sisingamangaraja)",
+   "url": "https://www.seratusinstitute.com/news/perjalanan-panjang-proyek-mass-rapid-transit-mrt-jakarta",
+   "publication": "2019",
+   "observed": "2026-12-21",
+   "rights": "Link only"
+  },
+  "csw": {
+   "title": "PT MRT Jakarta · Jembatan Layang Stasiun ASEAN Dibuka",
+   "url": "https://landingpage-dev.jakartamrt.co.id/id/info-terkini/jembatan-layang-stasiun-asean-dibuka",
+   "publication": "May 2021",
+   "observed": "2026-12-21",
+   "rights": "Link only"
+  },
+  "core": {
+   "title": "JakSim by 0xNihilist · central slab",
+   "url": "https://github.com/alexandephilia/JakSim",
+   "publication": "2026-12-05T04:52:30.000Z",
+   "observed": "2026-12-21",
+   "rights": "OpenStreetMap contributors, ODbL. Overpass API extract (JakPus + JakBar + JakSel).",
+   "sha256": "ac747abcaefe5297bea1a6e64ce256bbc0cc623de8c02e1ccfc0e2378ee4119f"
+  },
+  "osm": {
+   "title": "© OpenStreetMap contributors · Java",
+   "url": "https://www.openstreetmap.org/way/661773062",
+   "publication": "2026-12-06T21:21:20Z",
+   "observed": "2026-12-21",
+   "rights": "ODbL 1.0",
+   "sha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9",
+   "frame": [
+    106.82752125,
+    -6.1836195,
+    110672.31793973382,
+    110574
+   ],
+   "coordinates": "WGS84 longitude, latitude. Native x east and z south in model metres."
+  },
+  "kit": {
+   "title": "JIRE · local rail kit and display frame",
+   "url": "site.json",
+   "publication": "Local model",
+   "observed": "2026-12-21",
+   "rights": "Internal study"
+  },
+  "csw22": {
+   "title": "NFarras · ASEAN MRT Station, from CSW 1 Bus Station (2022)",
+   "url": "https://commons.wikimedia.org/wiki/File:ASEAN_MRT_Station,_from_CSW_1_Bus_Station_(2022).jpg",
+   "publication": "14 August 2022, 15:38:24",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/ASEAN_MRT_Station,_from_CSW_1_Bus_Station_(2022).jpg",
+   "sha256": "b982136a64848cabfa598e330a41112e08b358a963cfc1b8d8b2fac95348aad0",
+   "previewSha256": "e7ffd8aeb9c278bccc3b541c3b08297c87938e7042a2b06750c4f103e2448d6b",
+   "author": "NFarras"
+  },
+  "queue": {
+   "title": "Slleong · ASEAN MRT Station 1",
+   "url": "https://commons.wikimedia.org/wiki/File:ASEAN_MRT_Station_1.jpg",
+   "publication": "13 November 2022, 10:56:51",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/publicdomain/zero/1.0/ · resized only",
+   "image": "ref/ASEAN_MRT_Station_1.jpg",
+   "sha256": "467e61e5f9142835483f3915b0736d0bf2414008ddbdffb571da7935afd3bddb",
+   "previewSha256": "a32c9d8da15037d55fe99495e5a38b5b51aa0ff2242df4974cc1f6973ffc678d",
+   "author": "Slleong"
+  },
+  "platform": {
+   "title": "Slleong · ASEAN MRT Station 2",
+   "url": "https://commons.wikimedia.org/wiki/File:ASEAN_MRT_Station_2.jpg",
+   "publication": "13 November 2022, 10:57:15",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/publicdomain/zero/1.0/ · resized only",
+   "image": "ref/ASEAN_MRT_Station_2.jpg",
+   "sha256": "256e3f255bfb9bcf4474ad18f81b2e8d663880ad6ee1f59edcb0bf11b112d7fd",
+   "previewSha256": "361cc3a0616f3fcb56a79b75cdfdbe6c6e0e60ca1dbbfae4c6e88227bdaa0c23",
+   "author": "Slleong"
+  },
+  "truss": {
+   "title": "Slleong · ASEAN MRT Station 3",
+   "url": "https://commons.wikimedia.org/wiki/File:ASEAN_MRT_Station_3.jpg",
+   "publication": "13 November 2022, 10:57:30",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/publicdomain/zero/1.0/ · resized only",
+   "image": "ref/ASEAN_MRT_Station_3.jpg",
+   "sha256": "b93f878e5137d6fe071e0d6054578062bb14ce32fec09b2068314c919801aa3e",
+   "previewSha256": "d2500bbe245aea074fd806a0d9300b33141100763e5bc4bfd5c9bebd33486791",
+   "author": "Slleong"
+  },
+  "street": {
+   "title": "Fikri RA · ASEAN MRT Station southern side",
+   "url": "https://commons.wikimedia.org/wiki/File:ASEAN_MRT_Station_southern_side.jpg",
+   "publication": "26 August 2020 (according to Exif data)",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/ASEAN_MRT_Station_southern_side.jpg",
+   "sha256": "e60a247dd40f9878965d45636ef4ef905e171d739ef795051c2521ace7fd012c",
+   "previewSha256": "8b9fbd19cdd94dd7aa716a4e0d4c42c6c81b2405968a3aa15244563eb1858b95",
+   "author": "Fikri RA"
+  },
+  "hall": {
+   "title": "NFarras · Interior of ASEAN MRT Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Interior_of_ASEAN_MRT_Station.jpg",
+   "publication": "7 August 2022, 13:17:28",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Interior_of_ASEAN_MRT_Station.jpg",
+   "sha256": "f56410936322ec12c195330dc2a1e5c9f4cd5391dcb6eda364ca26339624b26e",
+   "previewSha256": "8380285f7624978b915cc30225a18996e977129e190d7a608a1b53dd5e4da00a",
+   "author": "NFarras"
+  },
+  "bridge": {
+   "title": "Irvan Cahyo N · Jembatan Penghubung CSW dan Stasiun MRT ASEAN",
+   "url": "https://commons.wikimedia.org/wiki/File:Jembatan_Penghubung_CSW_dan_Stasiun_MRT_ASEAN.jpg",
+   "publication": "25 December 2021 (according to Exif data)",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Jembatan_Penghubung_CSW_dan_Stasiun_MRT_ASEAN.jpg",
+   "sha256": "9a86935a65575914774c4f805106516eebdb8e164d28feae065e7065045bd8f8",
+   "previewSha256": "dc4656c2cb775b768d74e7bb9979c95d560c76e5dbf1d376f0e99847cee7895a",
+   "author": "Irvan Cahyo N"
+  },
+  "night": {
+   "title": "Medelam · Stasiun MRT ASEAN dari Halte CSW 1",
+   "url": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_ASEAN_dari_Halte_CSW_1.jpg",
+   "publication": "28 November 2024, 20:08:33",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Stasiun_MRT_ASEAN_dari_Halte_CSW_1.jpg",
+   "sha256": "d3d65521fb3b8ac1d637370238082d93901084aaf2c4b4f652989fc2a13a1612",
+   "previewSha256": "1d9ee9feb08303f43f5a1e2073a809ccbe10d0b2429c41d9f45311e7ba82cf72",
+   "author": "Medelam"
+  }
+ },
+ "parameters": [
+  {
+   "name": "Station extent",
+   "classification": "Secondary-source specification",
+   "value": "Design description for Sisingamangaraja (ASEAN) gives 175 × 21 m, platform +14 m, roof +24 m",
+   "limit": "The pinned station sheet agrees. The shell follows the mapped outline, with design heights above one street datum.",
+   "sources": [
+    "profile",
+    "osm"
+   ]
+  },
+  {
+   "name": "Registration",
+   "classification": "Secondary-source specification",
+   "value": "Mapped 163.92 × 24.96 m, 0.15° west of north",
+   "limit": "The mapped station node lies 8.87 m from the footprint centroid. The stop and display positions remain independent.",
+   "sources": [
+    "osm",
+    "core"
+   ]
+  },
+  {
+   "name": "Roof and envelope",
+   "classification": "Photo-derived estimate",
+   "value": "Raised ridge over white arches, exposed framing, silver panels and dark openings",
+   "limit": "Rib section, cladding and opposite elevation are estimates. The southern street reference predates the completed interchange.",
+   "sources": [
+    "csw22",
+    "night",
+    "street",
+    "truss"
+   ]
+  },
+  {
+   "name": "Platforms",
+   "classification": "Photo-derived estimate",
+   "value": "Side platforms, partial-height screens, directional floor markings and visible steel",
+   "limit": "Exact door positions, screen spacings and queuing arrangements are unverified.",
+   "sources": [
+    "queue",
+    "platform",
+    "hall",
+    "truss"
+   ]
+  },
+  {
+   "name": "Access bridge",
+   "classification": "Official design specification",
+   "value": "Operator describes a covered link about 144 m long and 4.5 m wide to the concourse",
+   "limit": "The native skybridge turns about 24 m before mapped Gate A. The model retains the existing turn and adds the remaining connection. The full span was not surveyed.",
+   "sources": [
+    "csw",
+    "bridge",
+    "osm",
+    "core"
+   ]
+  },
+  {
+   "name": "Access B and C",
+   "classification": "Secondary-source specification",
+   "value": "Two mapped stairways and one east lift location",
+   "limit": "Compare the stair projections with the native surface drawing in Access. No walking transfers inferred.",
+   "sources": [
+    "osm",
+    "core"
+   ]
+  },
+  {
+   "name": "Track and vehicle fit",
+   "classification": "Illustrative assumption",
+   "value": "Rail +12.9 m, track centres 5 m apart, nominal platform edge 1.75 m from track",
+   "limit": "Registered display sections share the Blok M BCA rail profile. Service and car positions are illustrative.",
+   "sources": [
+    "kit",
+    "truss",
+    "osm"
+   ]
+  },
+  {
+   "name": "Unresolved",
+   "classification": "Unknown",
+   "value": "As-built details, surveyed curb lines, entrance identity and structural spans",
+   "limit": "No licensed BIM or engineering drawings established. No real service, safety or capacity determination.",
+   "sources": [
+    "csw",
+    "core"
+   ]
+  }
+ ]
+}
