@@ -1,0 +1,257 @@
+{
+ "station": {
+  "name": "Senayan",
+  "node": "n6196107724",
+  "lonlat": [
+   106.8024926,
+   -6.2267337
+  ],
+  "axis": 51.59,
+  "footprint": null,
+  "tracks": [
+   "w512998833",
+   "w485764779"
+  ],
+  "entrances": [
+   {
+    "id": "n4908434444",
+    "label": "C",
+    "lonlat": [
+     106.802465,
+     -6.2270679
+    ]
+   },
+   {
+    "id": "n10121357638",
+    "label": null,
+    "lonlat": [
+     106.8020237,
+     -6.2267562
+    ]
+   },
+   {
+    "id": "n10121357641",
+    "label": null,
+    "lonlat": [
+     106.8027417,
+     -6.2262094
+    ]
+   },
+   {
+    "id": "n10121357642",
+    "label": null,
+    "lonlat": [
+     106.802866,
+     -6.2267586
+    ]
+   }
+  ],
+  "classification": "underground",
+  "facade": "Small street pavilions in a business district",
+  "roof": "Entrance cover geometry unverified",
+  "platform": "below grade, platform outline unverified",
+  "published_m": "200 × 19. Platform −14, concourse −3.",
+  "photo": {
+   "page": "https://commons.wikimedia.org/wiki/File:Senayan_MRT_Entrance_Nov_2023.jpg",
+   "use": "link only",
+   "author": "Griff88",
+   "date": "12 November 2023, 16:29:43",
+   "license": "CC BY-SA 4.0"
+  },
+  "uncertainty": "Published scope may differ from OSM. Entrances within 255 m are candidates. Cladding, dimensions and clearances require confirmation."
+ },
+ "sources": {
+  "profile": {
+   "title": "PT MRT Jakarta · 2024 Annual Report, p.177",
+   "url": "https://jakartamrt.co.id/sites/default/files/2025-05/Book%20-%20MRT%20Jakarta%20-%20AR%202024%20-%20250502.pdf#page=177",
+   "publication": "2024",
+   "observed": "2026-12-21",
+   "rights": "Link only"
+  },
+  "transition": {
+   "title": "PT MRT Jakarta · 2014 Annual Report, p.45",
+   "url": "https://jakartamrt.co.id/sites/default/files/2020-07/Annual-Report-MRT-Jakarta-2014.pdf#page=45",
+   "publication": "2014",
+   "observed": "2026-12-21",
+   "rights": "Link only"
+  },
+  "core": {
+   "title": "JakSim by 0xNihilist · native core",
+   "url": "https://github.com/alexandephilia/JakSim",
+   "publication": "2026-12-05T04:52:30.000Z",
+   "observed": "2026-12-21",
+   "rights": "OpenStreetMap contributors, ODbL. Overpass API extract (JakPus + JakBar + JakSel).",
+   "sha256": "ac747abcaefe5297bea1a6e64ce256bbc0cc623de8c02e1ccfc0e2378ee4119f"
+  },
+  "osm": {
+   "title": "© OpenStreetMap contributors · Java",
+   "url": "https://www.openstreetmap.org/node/6196107724",
+   "publication": "2026-12-06T21:21:20Z",
+   "observed": "2026-12-21",
+   "rights": "ODbL 1.0",
+   "sha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9",
+   "frame": [
+    106.82752125,
+    -6.1836195,
+    110672.31793973382,
+    110574
+   ],
+   "coordinates": "JakSim DKI affine from WGS84 lon,lat"
+  },
+  "canopy": {
+   "title": "© OpenStreetMap contributors · mapped cover",
+   "url": "https://www.openstreetmap.org/way/1299042491",
+   "publication": "2026-12-06T21:21:20Z",
+   "observed": "2026-12-21",
+   "rights": "ODbL 1.0"
+  },
+  "kit": {
+   "title": "JIRE · ASEAN interface and rail components",
+   "url": "site.json",
+   "publication": "SN-01",
+   "observed": "2026-12-21",
+   "rights": "Local review"
+  },
+  "screen": {
+   "title": "Vulphere · Jakarta MRT Senayan MRT Station Platform Screen Door",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Senayan_MRT_Station_Platform_Screen_Door.jpg",
+   "publication": "25 March 2019, 18:18:35",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_Senayan_MRT_Station_Platform_Screen_Door.jpg",
+   "sha256": "4abb9e1996303da71bd856a08eea447ba75a85501541d72521d093e78e0130d4",
+   "previewSha256": "66754ff7d2d33fe0054a09c004480dfa243f3d94aeae30659083b15f50145dd1",
+   "author": "Vulphere"
+  },
+  "sign": {
+   "title": "VulcanSphere · Jakarta MRT Senayan MRT Station signage",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Senayan_MRT_Station_signage.jpg",
+   "publication": "25 March 2019, 18:15:00",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_Senayan_MRT_Station_signage.jpg",
+   "sha256": "7199cee9bce996a6c419d22d302faefb78eabb37d5d3f2684eddd52777f706cc",
+   "previewSha256": "d391829dcf436152306eeb69a212acbd2ce84342e521b7a1bdd9f55766d8ef89",
+   "author": "VulcanSphere"
+  },
+  "street": {
+   "title": "Theoez · Jakarta MRT Senayan Station Enterance-Exit",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Senayan_Station_Enterance-Exit.jpg",
+   "publication": "31 March 2019",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_Senayan_Station_Enterance-Exit.jpg",
+   "sha256": "17739622ef13c4a9eff603c89e78174ca58378387de38585c69a8bcaea8c7a94",
+   "previewSha256": "252163f8097debc15b2a6bbd47611f08cf5d7a18e6cd217ad6ca2160af121cf6",
+   "author": "Theoez"
+  },
+  "platform": {
+   "title": "VulcanSphere · Jakarta MRT Senayan Station Platform",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Senayan_Station_Platform.jpg",
+   "publication": "29 March 2019, 15:38:31",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_Senayan_Station_Platform.jpg",
+   "sha256": "be161f2779942bb24945773f443ddb0c7d11af031f118027089d94782fa72b46",
+   "previewSha256": "f8c3c2ea22bace544215639107e7df36db1ce43db0e734396e73219094d1b4d2",
+   "author": "VulcanSphere"
+  },
+  "entrance": {
+   "title": "Griff88 · Senayan MRT Entrance Nov 2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Senayan_MRT_Entrance_Nov_2023.jpg",
+   "publication": "12 November 2023, 16:29:43",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Senayan_MRT_Entrance_Nov_2023.jpg",
+   "sha256": "0f975d4105556e5b9978623ac07335ba6bd118cc5a8e87dacc228e44daf37aca",
+   "previewSha256": "3c28d506fef929f4ab70c0bc2bf7f680f07dc557e5d0027e7213ad62cfc22fe8",
+   "author": "Griff88"
+  },
+  "hall": {
+   "title": "Vulphere · Senayan MRT Station indoor",
+   "url": "https://commons.wikimedia.org/wiki/File:Senayan_MRT_Station_indoor.jpg",
+   "publication": "22 March 2019, 15:47:25",
+   "observed": "2026-12-21",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Senayan_MRT_Station_indoor.jpg",
+   "sha256": "8a42261765293ef4b11d584d04a8f04703d97beafd7a517a0f488e482d873418",
+   "previewSha256": "bf6309f4f5f9119ad82ece256e88d816f47f054a7ea35e738370f859d52a56cc",
+   "author": "Vulphere"
+  }
+ },
+ "parameters": [
+  {
+   "name": "Station box",
+   "classification": "Official design specification",
+   "value": "MRT Jakarta describes 200 × 19 m, platform about 14 m below ground and concourse about 3 m below street level",
+   "limit": "The box is a design rectangle. No mapped outer wall polygon or as-built drawings were available.",
+   "sources": [
+    "profile"
+   ]
+  },
+  {
+   "name": "Registration",
+   "classification": "Secondary-source specification",
+   "value": "Station node, two stop positions, four entrances, two lift paths and running ways",
+   "limit": "Station angle follows the fitted rail direction. The station and access models are independent of service anchors.",
+   "sources": [
+    "osm",
+    "core"
+   ]
+  },
+  {
+   "name": "Street entrances",
+   "classification": "Photo-derived estimate",
+   "value": "Pale inclined frames, glass walls, blue lintel and yellow gate marker",
+   "limit": "A is the clearest reference. Other pavilions use the same family. Canopy dimensions are provisional.",
+   "sources": [
+    "entrance",
+    "street"
+   ]
+  },
+  {
+   "name": "Island platform",
+   "classification": "Photo-derived estimate",
+   "value": "Full-height screens, dark blue signs, colored queue markings and ceiling lights",
+   "limit": "Door pitch, stairs, floor pattern and current branding are inferred. Several images predate the naming change.",
+   "sources": [
+    "screen",
+    "platform",
+    "sign",
+    "hall"
+   ]
+  },
+  {
+   "name": "Ramp and bore",
+   "classification": "Illustrative assumption",
+   "value": "Sisingamangaraja transition from the 11.8 m joint to rail at −15.1 m",
+   "limit": "The mapped cover and published corridor guide the descent. Exact grades, portal chainages, support spacing and tunnel geometry have no surveyed confirmation.",
+   "sources": [
+    "transition",
+    "canopy",
+    "core",
+    "kit"
+   ]
+  },
+  {
+   "name": "Track fit",
+   "classification": "Illustrative assumption",
+   "value": "Two running axes at ±6.50 m through the box",
+   "limit": "Fitted approach departs locally from OSM by up to 4.96 m in the sampled nearest-line test. Synthetic M1 playback only.",
+   "sources": [
+    "kit",
+    "osm"
+   ]
+  },
+  {
+   "name": "Physical connections",
+   "classification": "Unknown",
+   "value": "Station wall and roof extents, curb clearance, access routes and door alignment",
+   "limit": "No transfer, accessibility, operational or safety determination.",
+   "sources": [
+    "osm",
+    "profile"
+   ]
+  }
+ ]
+}
