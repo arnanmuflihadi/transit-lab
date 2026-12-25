@@ -1,0 +1,173 @@
+[
+ {
+  "key": "istora",
+  "version": "IS-01",
+  "label": "Istora Mandiri",
+  "mode": "MRT",
+  "tile": "jakpus",
+  "body": "n6196107723",
+  "theta": 0.6134832320760069,
+  "x": -2091.5241997364374,
+  "z": 4287.009267000005,
+  "lon": 106.8086229,
+  "lat": -6.22239,
+  "footprint": [
+   [
+    -110,
+    -10
+   ],
+   [
+    110,
+    -10
+   ],
+   [
+    110,
+    10
+   ],
+   [
+    -110,
+    10
+   ],
+   [
+    -110,
+    -10
+   ]
+  ],
+  "footprintSource": "Design rectangle centred on station node. No mapped station outline.",
+  "length": 220.0,
+  "width": 20.0,
+  "platformZ": -15.0,
+  "rail": -16.1,
+  "crown": 5.0,
+  "edge": 1.75,
+  "spacing": 7.625667571256389,
+  "concourse": -3.0,
+  "stairs": [],
+  "stairGates": [],
+  "access": {},
+  "gates": {
+   "A": [
+    -77.89039449733814,
+    29.920214421901264
+   ],
+   "B": [
+    2.0776019347741865,
+    26.787571039143028
+   ],
+   "C": [
+    -79.63564765996907,
+    -26.8258670173609
+   ],
+   "D": [
+    86.01849672734224,
+    -26.258083431897276
+   ]
+  },
+  "lifts": [
+   [
+    -42.21861000822144,
+    28.92892845238759
+   ],
+   [
+    -43.41676265336533,
+    -29.135492011158192
+   ]
+  ],
+  "walks": {},
+  "gateIDs": {
+   "B": "n10121357658",
+   "D": "n10121357661",
+   "C": "n10121357662",
+   "A": "n10121357663"
+  },
+  "liftIDs": [
+   "n10121357659",
+   "n10121357660"
+  ],
+  "walkIDs": {},
+  "hold": [
+   "Subsurface outline unverified",
+   "Illustrative rail height and platform edges",
+   "Footpaths confirm street anchors only. Interior links and elevations unverified."
+  ],
+  "camera": [
+   -68,
+   -46,
+   4,
+   -25,
+   -27,
+   2
+  ],
+  "context": [
+   -105,
+   -100,
+   65,
+   0,
+   0,
+   0
+  ],
+  "platform": [
+   28,
+   -2,
+   -12.3,
+   -14,
+   0,
+   -12.5
+  ],
+  "tracks": [
+   "w485764779",
+   "w512998833"
+  ],
+  "stops": {
+   "n6124539585": {
+    "ref": "1",
+    "track": "w485764779",
+    "local": [
+     -0.45554667149832184,
+     7.907401824132879
+    ]
+   },
+   "n6195583570": {
+    "ref": "2",
+    "track": "w512998833",
+    "local": [
+     0.5003722159199699,
+     -7.343933318380399
+    ]
+   }
+  },
+  "nodeOffset": [
+   0.0,
+   0.0
+  ],
+  "nativeOffsetM": null,
+  "streetOffsetsM": {},
+  "stopMidpointOffsetM": 0.28262434714990053,
+  "axisErrorDeg": 0.9312278179393942,
+  "trackBearingsDeg": [
+   55.315077435441154,
+   55.781227817939396
+  ],
+  "source": "evidence.json",
+  "asset": "istora-detail.glb",
+  "sha256": "b1e99a8eeca06018806ecbacf3d3eee776c1be9b09aa7c0e322f78bfa8fa8d7d",
+  "bytes": 8804192,
+  "contextLOD": {
+   "asset": "istora-context.glb",
+   "sha256": "136f6ea2097b91468e21c7ce0714eadc09628ecf352c0cf269d323baa0d02a7c",
+   "bytes": 7507700
+  },
+  "city": {
+   "asset": "istora-city.glb",
+   "sha256": "7c19bddf56e84bbb42cdd8a2f42b79d193b10fc3f3a5a66d91ac01be97dfc4c7",
+   "bytes": 7330976,
+   "gates": "IG-01"
+  },
+  "geometryOnly": true,
+  "link": {
+   "asset": "istora-link.glb",
+   "sha256": "5e36d9d72267a749dd737589d6e392184f540c34cfab0367362d99c8068e9870",
+   "bytes": 11970576
+  }
+ }
+]

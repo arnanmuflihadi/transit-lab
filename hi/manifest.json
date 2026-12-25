@@ -1,0 +1,219 @@
+[
+ {
+  "key": "hi",
+  "version": "HI-01",
+  "label": "Bundaran HI Bank Jakarta",
+  "mode": "MRT",
+  "tile": "jakpus",
+  "body": "n6196107719",
+  "theta": 1.5791739072044693,
+  "x": -499.4475700140589,
+  "z": 911.6715726000245,
+  "lon": 106.8230084,
+  "lat": -6.1918644,
+  "footprint": [
+   [
+    -105.0,
+    -10.0
+   ],
+   [
+    105.0,
+    -10.0
+   ],
+   [
+    105.0,
+    10.0
+   ],
+   [
+    -105.0,
+    10.0
+   ],
+   [
+    -105.0,
+    -10.0
+   ]
+  ],
+  "footprintSource": "Published 400 x 20 m box. 210 m hold the platform; 190 m south of it hold the published scissors crossover. No mapped outline.",
+  "length": 210.0,
+  "width": 20.0,
+  "platformZ": -18.0,
+  "rail": -19.1,
+  "concourse": -10.0,
+  "boxSouth": -295.0,
+  "crown": 4.45,
+  "edge": 1.75,
+  "spacing": 7.4,
+  "mappedSpacing": 5.902,
+  "bow": [
+   -0.23931645600608034,
+   0.0106093275099939,
+   9.87640213302143e-06
+  ],
+  "bowResidualM": 0.04722711750144426,
+  "mappedHalfSpacingM": [
+   4.97448799971733,
+   7.1349378787345366
+  ],
+  "stairs": [],
+  "stairGates": [],
+  "access": {},
+  "walks": {},
+  "gates": {
+   "A": [
+    -114.19354060421404,
+    25.10623517443738
+   ],
+   "B": [
+    73.278462853633,
+    34.13841677528909
+   ],
+   "C": [
+    -95.4126013647757,
+    -0.7169185232306037
+   ],
+   "D": [
+    -43.7854333496341,
+    -18.071830642500128
+   ],
+   "E": [
+    38.752170297122326,
+    -17.800429274562138
+   ],
+   "F": [
+    109.96859898171516,
+    -17.290302572537247
+   ]
+  },
+  "gateIDs": {
+   "F": "n11871166077",
+   "A": "n11871166078",
+   "B": "n11871166079",
+   "C": "n13456511728",
+   "E": "n13456511730",
+   "D": "n13724394468"
+  },
+  "heading": {
+   "A": -1,
+   "C": -1,
+   "D": -1,
+   "E": 1,
+   "F": 1
+  },
+  "headingSource": {
+   "A": "photograph and detected roof",
+   "B": "mapped building, mouth faces east",
+   "C": "mapped steps",
+   "D": "inferred from lift D-E",
+   "E": "inferred from lift D-E",
+   "F": "inferred, stairs descend toward the box"
+  },
+  "roofs": {
+   "A": {
+    "id": "ov_542eedf58f",
+    "source": "Google Open Buildings",
+    "rect": [
+     -119.09760870354776,
+     -105.09391124644165,
+     22.934043176527933,
+     28.433850172059575
+    ]
+   },
+   "B": {
+    "id": "w492893119",
+    "source": "osm",
+    "rect": [
+     69.4376639190197,
+     77.15102653268494,
+     31.408990459824512,
+     56.97092673903655
+    ]
+   }
+  },
+  "halte": [
+   -265.36894223189336,
+   -107.82839302475142,
+   -6.766359205815541,
+   2.2500799335203245
+  ],
+  "stepsC": [
+   [
+    -107.97587028995635,
+    -0.9104920095621218
+   ],
+   [
+    -95.4126013647757,
+    -0.7169185232306037
+   ]
+  ],
+  "lifts": [
+   [
+    5.3225131864061055,
+    -20.67463483198898
+   ]
+  ],
+  "liftIDs": {
+   "DE": "n13736908074"
+  },
+  "hold": [
+   "Subsurface outline unverified",
+   "Illustrative rail height, platform edges and room layout",
+   "Passages between gates, lifts and concourse are inferred"
+  ],
+  "tracks": [
+   "w485764779",
+   "w512998833"
+  ],
+  "stops": {
+   "n6195583568": {
+    "ref": "1",
+    "track": "w485764779",
+    "local": [
+     1.4275571116193357,
+     5.41117413232712
+    ]
+   },
+   "n6195583567": {
+    "ref": "2",
+    "track": "w512998833",
+    "local": [
+     1.6863480665640687,
+     -5.935304640311894
+    ]
+   }
+  },
+  "nodeOffset": [
+   0.0,
+   -0.0
+  ],
+  "stopMidpointOffsetM": 1.57885387608526,
+  "axisErrorDeg": 1.1770056939411973,
+  "trackBearingsDeg": [
+   179.5868215152805,
+   178.3429943060588
+  ],
+  "source": "source-register.md",
+  "asset": "hi-detail.glb",
+  "sha256": "7794db520f5a8912c83e01c4d799251f38b60a3e3d9d249ec213a1faf8a273ef",
+  "bytes": 15723140,
+  "triangles": 288620,
+  "contextLOD": {
+   "asset": "hi-context.glb",
+   "sha256": "091bcf562f2e3232113ea5eaeee0723399aa9b9b12ef6ec3aa8a3647470fc171",
+   "bytes": 12710176,
+   "triangles": 233822
+  },
+  "city": {
+   "asset": "hi-city.glb",
+   "sha256": "dce3fae72329e59f7d764f7e7143917eb8d12fa2e349ed4d9353d90bdc970d2a",
+   "bytes": 13879172,
+   "triangles": 248532
+  },
+  "link": {
+   "asset": "hi-link.glb",
+   "sha256": "6ff7d6d72d468cf89700d8695a28264f5fd6a96f028ef145f7cf79df963105a0",
+   "bytes": 17947588,
+   "triangles": 333102
+  },
+  "geometryOnly": true
+ }
+]
