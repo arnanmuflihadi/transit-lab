@@ -1,0 +1,361 @@
+{
+ "station": {
+  "name": "Fatmawati",
+  "node": "n6577753462",
+  "lonlat": [
+   106.7924644,
+   -6.2924511
+  ],
+  "axis": 90.47,
+  "footprint": {
+   "id": "w1298002487",
+   "ring": [
+    [
+     106.7916167,
+     -6.2923538
+    ],
+    [
+     106.791615,
+     -6.2925673
+    ],
+    [
+     106.791784,
+     -6.2925686
+    ],
+    [
+     106.793238,
+     -6.2925798
+    ],
+    [
+     106.7932919,
+     -6.2925802
+    ],
+    [
+     106.7932935,
+     -6.2923664
+    ],
+    [
+     106.7932315,
+     -6.2923659
+    ],
+    [
+     106.7916167,
+     -6.2923538
+    ]
+   ],
+   "axis": 90.44,
+   "length": 185.59,
+   "width": 23.65
+  },
+  "tracks": [
+   "w898547117",
+   "w898547115"
+  ],
+  "entrances": [
+   {
+    "id": "n12042877807",
+    "label": "D",
+    "lonlat": [
+     106.793238,
+     -6.2925798
+    ]
+   },
+   {
+    "id": "n12042877815",
+    "label": "A",
+    "lonlat": [
+     106.7932315,
+     -6.2923659
+    ]
+   },
+   {
+    "id": "n12042877899",
+    "label": "B",
+    "lonlat": [
+     106.7917628,
+     -6.292584
+    ]
+   },
+   {
+    "id": "n12042877900",
+    "label": "C",
+    "lonlat": [
+     106.7918068,
+     -6.2925839
+    ]
+   }
+  ],
+  "classification": "elevated",
+  "facade": "Blue end and horizontal louvres",
+  "roof": "White membrane vault",
+  "platform": "two sides, earlier W1 photographic evidence",
+  "published_m": "175 × 22.3. Platform +25.6, roof +34.3. Conflicts with W1 display heights.",
+  "photo": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bangunan_Stasiun_Fatmawati.jpg",
+   "use": "link only",
+   "author": "Irvan Cahyo N",
+   "date": "22 December 2022 (according to Exif data)",
+   "license": "CC BY-SA 4.0"
+  },
+  "uncertainty": "Published scope may differ from OSM. Entrances within 255 m are candidates. Cladding, dimensions and clearances require confirmation."
+ },
+ "sources": {
+  "mrt": {
+   "title": "MRT Jakarta · Fatmawati Indomaret",
+   "url": "https://landingpage-dev.jakartamrt.co.id/id/stasiun/stasiun-fatmawati-indomaret",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Reference only. No reproduction."
+  },
+  "profile": {
+   "title": "MRT Jakarta · station business profile",
+   "url": "https://bisnis.jakartamrt.co.id/naming-right",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Reference only. No reproduction.",
+   "sha256": "76374ce12f57ab468e3b045522b4874f91a6c04af34bdb3fc06771ce62a6f1f3"
+  },
+  "aerial": {
+   "title": "MRT Jakarta · Irwan Citrajaya · aerial context",
+   "url": "https://jakartamrt.co.id/id/info-terkini/fatmawati-ruang-atas-yang-dinamis",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Reference only. No reproduction."
+  },
+  "jica": {
+   "title": "JICA · SITRAMP I, volume III, chapter 4 · early alternatives only",
+   "url": "https://openjicareport.jica.go.jp/pdf/11640612_04.PDF",
+   "publication": "1999 design cited",
+   "observed": "2026-12-20",
+   "rights": "Reference only. No reproduction."
+  },
+  "contract": {
+   "title": "MRT Jakarta · Tokyu and Wijaya Karya · CP101–102 overview",
+   "url": "https://djpk.kemenkeu.go.id/wp-content/uploads/2021/03/Foto-Kontraktor-Proyek-MRT-Jakarta-Fase-1-dan-Fase-2.pdf",
+   "publication": "2021 upload",
+   "observed": "2026-12-20",
+   "rights": "Reference only. No reproduction."
+  },
+  "osm": {
+   "title": "© OpenStreetMap contributors · snapshot java-261206",
+   "url": "https://www.openstreetmap.org/way/1298002487",
+   "publication": "2026-12-06",
+   "observed": "2026-12-20",
+   "rights": "ODbL 1.0",
+   "sha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9"
+  },
+  "w1": {
+   "title": "JakSim · JIRE W1 and T6 display inputs",
+   "url": "site.json",
+   "publication": "Local snapshot",
+   "observed": "2026-12-20",
+   "rights": "Local review only",
+   "sha256": "ef969080de084ffd85f0f6c980dadf2f4c675b47530d65a9c03662f8984b1deb"
+  },
+  "end": {
+   "title": "Irvan Cahyo N · Bangunan Stasiun Fatmawati",
+   "url": "https://commons.wikimedia.org/wiki/File:Bangunan_Stasiun_Fatmawati.jpg",
+   "publication": "22 December 2022 (according to Exif data)",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Bangunan_Stasiun_Fatmawati.jpg",
+   "sha256": "463b1a902ee369f4850aee31fc24e1307e642652a52a34ecbc29fc823e694cc2",
+   "previewSha256": "448745d1c3495b3a87f72b519c97cbe19281d742410a9cf35b6e4545fe25193c"
+  },
+  "inside": {
+   "title": "Lima_Em_Railfans · Inside the elevated MRT Jakarta Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Inside_the_elevated_MRT_Jakarta_Station.jpg",
+   "publication": "3 April 2019 (according to Exif data)",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/3.0 · resized only",
+   "image": "ref/Inside_the_elevated_MRT_Jakarta_Station.jpg",
+   "sha256": "5fc2847a0111df8f9feefecacd62afa53fb3e5590d9f3ef00fd7686b07d3284d",
+   "previewSha256": "68e42bcb99bc2bf7be2fdc0cb110b8a098bd7726b8c71aaf2e93337ff221304b"
+  },
+  "sign": {
+   "title": "VulcanSphere · Jakarta MRT Fatmawati MRT Station signage",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Fatmawati_MRT_Station_signage.jpg",
+   "publication": "25 March 2019, 19:38:00",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_Fatmawati_MRT_Station_signage.jpg",
+   "sha256": "2fe7bb9713929eb4777959a890ab1f2471cad9005d65aeec518110677a02c3bd",
+   "previewSha256": "7bedd3cc292076e32c7874fa1a6ab097c02327f97dad1d996cfed323c7b29b48"
+  },
+  "approach": {
+   "title": "Irfan Muhammad · Jakarta MRT TS12 entering Fatmawati Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_TS12_entering_Fatmawati_Station.jpg",
+   "publication": "16 July 2019, 13:26:27",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_TS12_entering_Fatmawati_Station.jpg",
+   "sha256": "8f924556bd9dc7bd7fd35648bb6581df07b92bb44e7fc5fb0054d6e3fd26ecf2",
+   "previewSha256": "8d3c9c77a4c396423d6722bd260bdb1dbd5c0f457c2bdd6cc2e724fe95163d8b"
+  },
+  "curve": {
+   "title": "Herusutimbul · MRT Jakarta Fatmawati Station",
+   "url": "https://commons.wikimedia.org/wiki/File:MRT_Jakarta_Fatmawati_Station.jpg",
+   "publication": "24 March 2021, 17:44:30",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/MRT_Jakarta_Fatmawati_Station.jpg",
+   "sha256": "6c75ea8f947e6bf5aaafd83d337dd15cbae6bcd91eb4a3d89f91b5b41d9486c9",
+   "previewSha256": "f12778e456b416fdb456fa31e8d61f06f23f06c118e30c23206ed8a81a42524b"
+  },
+  "east": {
+   "title": "Myeyes.picture · New way of Jakarta Mass Transportation",
+   "url": "https://commons.wikimedia.org/wiki/File:New_way_of_Jakarta_Mass_Transportation.jpg",
+   "publication": "28 August 2020, 08:45:13",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/New_way_of_Jakarta_Mass_Transportation.jpg",
+   "sha256": "a141e5e63e91dbfbbca12bd61ee2b994a25972999b59b2ad41bb134a36f930f2",
+   "previewSha256": "32b53cf249bb354fdb9652fabc3453beffead36c4906fe4b771d2e65ffbc33d3"
+  },
+  "screen": {
+   "title": "VulcanSphere · Two Ratangga trains at Fatmawati MRT Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Two_Ratangga_trains_at_Fatmawati_MRT_Station.jpg",
+   "publication": "5 April 2019, 19:00:54",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Two_Ratangga_trains_at_Fatmawati_MRT_Station.jpg",
+   "sha256": "3722ab5bbab3b09457fe90f29cfe403ebfad3c16677ef59364635be66055a6fa",
+   "previewSha256": "f18cb57256d6cb2046e88a59179fc9c93e1cb89a23d8c496edd344cab4232b8c"
+  }
+ },
+ "parameters": [
+  {
+   "name": "Station dimensions",
+   "classification": "Official design specification",
+   "value": "175 × 22.3 m",
+   "limit": "Review shell only. The operator does not define the exact boundaries.",
+   "sources": [
+    "mrt",
+    "profile"
+   ]
+  },
+  {
+   "name": "Vertical section",
+   "classification": "Official design specification",
+   "value": "25.6 m platform · 34.3 m roof above road",
+   "limit": "Intermediate level below concourse. Neither intermediate nor concourse height is published here.",
+   "sources": [
+    "mrt",
+    "profile"
+   ]
+  },
+  {
+   "name": "Geographic envelope",
+   "classification": "Secondary-source specification",
+   "value": "185.59 × 23.65 m · 90.44° true",
+   "limit": "OSM building centroid, track tangent 90.47°. The stop node differs from the centroid.",
+   "sources": [
+    "osm"
+   ]
+  },
+  {
+   "name": "City fitting",
+   "classification": "Illustrative assumption",
+   "value": "13.964 m rail · 15.064 m platform",
+   "limit": "Existing synthetic display grade held. The city fits the mapped footprint. Neither frame is surveyed.",
+   "sources": [
+    "w1"
+   ]
+  },
+  {
+   "name": "Roof",
+   "classification": "Photo-derived estimate",
+   "value": "White single vault and paired scalloped eaves",
+   "limit": "120 m cover offset west. Bay count, arch rise and exposed length estimated.",
+   "sources": [
+    "end",
+    "inside",
+    "east"
+   ]
+  },
+  {
+   "name": "Facade",
+   "classification": "Photo-derived estimate",
+   "value": "Blue folded end panels, horizontal blades and inset blue return",
+   "limit": "East face extrapolated. Signage follows 2022.",
+   "sources": [
+    "end",
+    "sign",
+    "mrt"
+   ]
+  },
+  {
+   "name": "Structure",
+   "classification": "Illustrative assumption",
+   "value": "Median supports and hammerheads",
+   "limit": "Existing visual column line and public road context. No foundation or headroom validation.",
+   "sources": [
+    "w1",
+    "end"
+   ]
+  },
+  {
+   "name": "Platforms",
+   "classification": "Photo-derived estimate",
+   "value": "Two side platforms with half-height screens",
+   "limit": "Screen pitch, floor markings, lighting and door positions illustrative.",
+   "sources": [
+    "screen",
+    "inside",
+    "approach"
+   ]
+  },
+  {
+   "name": "Tracks and power",
+   "classification": "Illustrative assumption",
+   "value": "W1 visual track pair · 1.55 m edge offset",
+   "limit": "Track spacing differs from OSM. Overhead supports and wire heights schematic.",
+   "sources": [
+    "w1",
+    "curve",
+    "east"
+   ]
+  },
+  {
+   "name": "Access equipment",
+   "classification": "Official design specification",
+   "value": "Street to intermediate level · 3 stairs, 2 escalators and 1 lift described",
+   "limit": "The operator also identifies membrane roofing and half-height screens. Mapping four labels to specific equipment remains unresolved.",
+   "sources": [
+    "profile"
+   ]
+  },
+  {
+   "name": "Access",
+   "classification": "Secondary-source specification",
+   "value": "A, B, C and D mapped",
+   "limit": "Three stair runs represented. Gate A remains on hold near the road. Labels are mapped entrance nodes.",
+   "sources": [
+    "osm",
+    "w1",
+    "mrt"
+   ]
+  },
+  {
+   "name": "Pedestrian connections",
+   "classification": "Unknown",
+   "value": "Short mapped access links only",
+   "limit": "Landing levels, lift layout, escalator positions and separate bridge geometry unverified.",
+   "sources": [
+    "mrt",
+    "osm"
+   ]
+  },
+  {
+   "name": "Drawings and reuse rights",
+   "classification": "Unknown",
+   "value": "No verified licensed as-built mesh or dimensioned construction set established",
+   "limit": "Early planning and construction package images cannot establish final details. No calibrated photogrammetry.",
+   "sources": [
+    "contract",
+    "jica",
+    "aerial"
+   ]
+  }
+ ]
+}
