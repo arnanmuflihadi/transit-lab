@@ -1,0 +1,332 @@
+{
+ "station": {
+  "name": "Cipete Raya",
+  "node": "n6196107729",
+  "lonlat": [
+   106.7973159,
+   -6.2783596
+  ],
+  "axis": 15.92,
+  "footprint": {
+   "id": "w1300045443",
+   "ring": [
+    [
+     106.7974123,
+     -6.277605
+    ],
+    [
+     106.7976367,
+     -6.2776673
+    ],
+    [
+     106.7975292,
+     -6.2780505
+    ],
+    [
+     106.7973523,
+     -6.278681
+    ],
+    [
+     106.7972059,
+     -6.2792028
+    ],
+    [
+     106.7969812,
+     -6.2791404
+    ],
+    [
+     106.7971235,
+     -6.2786329
+    ],
+    [
+     106.7973031,
+     -6.2779936
+    ],
+    [
+     106.7974123,
+     -6.277605
+    ]
+   ],
+   "axis": 15.69,
+   "length": 176.43,
+   "width": 25.82
+  },
+  "tracks": [
+   "w382750282",
+   "w512995216"
+  ],
+  "entrances": [
+   {
+    "id": "n12041984687",
+    "label": "A",
+    "lonlat": [
+     106.7971235,
+     -6.2786329
+    ]
+   },
+   {
+    "id": "n12041984705",
+    "label": "B",
+    "lonlat": [
+     106.7972577,
+     -6.2780684
+    ]
+   },
+   {
+    "id": "n12041984706",
+    "label": "C",
+    "lonlat": [
+     106.7973008,
+     -6.2779199
+    ]
+   },
+   {
+    "id": "n12041984807",
+    "label": "E",
+    "lonlat": [
+     106.7974014,
+     -6.278655
+    ]
+   },
+   {
+    "id": "n12041984808",
+    "label": "D",
+    "lonlat": [
+     106.7973837,
+     -6.2787201
+    ]
+   },
+   {
+    "id": "n12041984815",
+    "label": "F",
+    "lonlat": [
+     106.7975292,
+     -6.2780505
+    ]
+   }
+  ],
+  "classification": "elevated",
+  "facade": "Earth brown palette",
+  "roof": "Zinc aluminium cover",
+  "platform": "two tracks, side arrangement requires confirmation",
+  "published_m": "175 × 22.3. Platform +16.3, roof +24.79.",
+  "photo": {
+   "page": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Cipete_Raya_Tuku_(April_2025)_01.jpg",
+   "use": "link only",
+   "author": "Medelam",
+   "date": "2 April 2025, 16:36:47",
+   "license": "CC BY-SA 4.0"
+  },
+  "uncertainty": "Published scope may differ from OSM. Entrances within 255 m are candidates. Cladding, dimensions and clearances require confirmation."
+ },
+ "sources": {
+  "mrt": {
+   "title": "MRT Jakarta · Cipete Raya",
+   "url": "https://landingpage-dev.jakartamrt.co.id/id/stasiun/stasiun-cipete-raya",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Reference only"
+  },
+  "profile": {
+   "title": "MRT Jakarta · business profile",
+   "url": "https://bisnis.jakartamrt.co.id/naming-right",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Reference only",
+   "sha256": "76374ce12f57ab468e3b045522b4874f91a6c04af34bdb3fc06771ce62a6f1f3"
+  },
+  "jica": {
+   "title": "JICA · SITRAMP I, vol III ch 4 · early design only",
+   "url": "https://openjicareport.jica.go.jp/pdf/11640612_04.PDF",
+   "publication": "1999 design cited",
+   "observed": "2026-12-20",
+   "rights": "Reference only"
+  },
+  "contract": {
+   "title": "Wijaya Karya · CP102 contract scope",
+   "url": "https://investor.wika.co.id/newsroom/Penyampaian_Prospektus_%5BWIKA%5D.pdf#page=152",
+   "publication": "2016",
+   "observed": "2026-12-20",
+   "rights": "Reference only"
+  },
+  "osm": {
+   "title": "© OpenStreetMap contributors · Java snapshot",
+   "url": "https://www.openstreetmap.org/way/1300045443",
+   "publication": "2026-12-06T21:21:20Z",
+   "observed": "2026-12-20",
+   "rights": "ODbL 1.0",
+   "sha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9"
+  },
+  "kit": {
+   "title": "JIRE elevated section and W1 display frame",
+   "url": "site.json",
+   "publication": "Local snapshot",
+   "observed": "2026-12-20",
+   "rights": "Local review"
+  },
+  "inside": {
+   "title": "Kaliper1 · Cipete Raya MRT station 1 Mar",
+   "url": "https://commons.wikimedia.org/wiki/File:Cipete_Raya_MRT_station_1_Mar.jpg",
+   "publication": "1 March 2025 (according to Exif data)",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Cipete_Raya_MRT_station_1_Mar.jpg",
+   "sha256": "b5c1e5de774658f30667dc01dc2f36c446e0acbe245819a7da39edd749b79c7e",
+   "previewSha256": "4cde464f011cfe9ecf74fa289d8d56fb4f8670b72adfb6783833a44559f0139b"
+  },
+  "doors": {
+   "title": "Kaliper1 · Cipete Raya MRT station 1 Mar II",
+   "url": "https://commons.wikimedia.org/wiki/File:Cipete_Raya_MRT_station_1_Mar_II.jpg",
+   "publication": "Taken on 1 March 2025, 14:43",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Cipete_Raya_MRT_station_1_Mar_II.jpg",
+   "sha256": "42318988a21330c521b221e316e49f92716c6b9a3c0e51c3114adadd262e5cfc",
+   "previewSha256": "b4444be525078202bba0e5de323d85ccdb8aa1c88a965d10efc7928a064e04c4"
+  },
+  "corner": {
+   "title": "Sumberjaya2014 · MRTJ Cipete Raya facade 20220924",
+   "url": "https://commons.wikimedia.org/wiki/File:MRTJ_Cipete_Raya_facade_20220924.jpg",
+   "publication": "24 September 2022, 14:12:12",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/MRTJ_Cipete_Raya_facade_20220924.jpg",
+   "sha256": "6ce7958882f4636bc9504e03342b5e1a16261de8464819345b228ecf9a799136",
+   "previewSha256": "d2f80cf6df78eb2bce884e688bace45393f78dfdcc21f57bb4a55cea442b5afa"
+  },
+  "train": {
+   "title": "VulcanSphere · Ratangga approaching Cipete Raya MRT Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Ratangga_approaching_Cipete_Raya_MRT_Station.jpg",
+   "publication": "6 April 2019, 15:05:32",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Ratangga_approaching_Cipete_Raya_MRT_Station.jpg",
+   "sha256": "a1928dec17e73f725d69d4b5a7c443626aa6e1a5a7ad3feb0d36b1e80b25325d",
+   "previewSha256": "87cedc51352d9dc65765a26411bbadead734eed7d87d4d03f5599fcd122192c1"
+  },
+  "end": {
+   "title": "Medelam · Stasiun MRT Cipete Raya Tuku (April 2025) 01",
+   "url": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Cipete_Raya_Tuku_(April_2025)_01.jpg",
+   "publication": "2 April 2025, 16:36:47",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Stasiun_MRT_Cipete_Raya_Tuku_(April_2025)_01.jpg",
+   "sha256": "0a0f887739b526afd461c44ad366e0cd456d684c0409bc0524f038848d2a861c",
+   "previewSha256": "4aa663ada341cb5aeead89a1898b672fd0c2e99dd7b6b3481f00bf53dc1fe8ee"
+  },
+  "platform": {
+   "title": "Medelam · Stasiun MRT Cipete Raya Tuku (April 2025) 02",
+   "url": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Cipete_Raya_Tuku_(April_2025)_02.jpg",
+   "publication": "2 April 2025, 16:40:38",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Stasiun_MRT_Cipete_Raya_Tuku_(April_2025)_02.jpg",
+   "sha256": "af0bcff7b860e4b087438f711a58fb29d6119859f5e1f0c4c1403a9d9db55877",
+   "previewSha256": "fcae4e4694020422648b3d2c516be87d88e9e30d93b1fce4cbd01cb208781d84"
+  }
+ },
+ "parameters": [
+  {
+   "name": "Shell and section",
+   "classification": "Official design specification",
+   "value": "175 × 22.3 m · platform +16.3 m · roof +24.79 m",
+   "limit": "Road reference assumed at local zero. No survey datum.",
+   "sources": [
+    "mrt",
+    "profile"
+   ]
+  },
+  {
+   "name": "Map registration",
+   "classification": "Secondary-source specification",
+   "value": "176.43 × 25.82 m · 15.69° from north",
+   "limit": "The mapped outline is broader. Use the centroid for the model, keep the stop node independent.",
+   "sources": [
+    "osm"
+   ]
+  },
+  {
+   "name": "Roof",
+   "classification": "Photo-derived estimate",
+   "value": "Zinc aluminium cover with repeated ribs",
+   "limit": "Shallow pitched section from the underside. The exact exterior profile, bay pitch and 124 m cover remain estimates.",
+   "sources": [
+    "mrt",
+    "inside",
+    "platform"
+   ]
+  },
+  {
+   "name": "Facade",
+   "classification": "Photo-derived estimate",
+   "value": "Copper-brown panels and dark name strip",
+   "limit": "2022 and 2025 differ. Sign follows 2025. Opposite end inferred.",
+   "sources": [
+    "corner",
+    "end"
+   ]
+  },
+  {
+   "name": "Access equipment",
+   "classification": "Official design specification",
+   "value": "4 stairs, 2 escalators and 2 lifts to the concourse",
+   "limit": "Six mapped stair ways include two conveying tags. Individual equipment assignments require confirmation.",
+   "sources": [
+    "mrt",
+    "osm"
+   ]
+  },
+  {
+   "name": "Entrances",
+   "classification": "Secondary-source specification",
+   "value": "A through F, two mapped lift nodes",
+   "limit": "Use short links to the mapped landings. Canopies, widths, landing heights and doorways are estimates.",
+   "sources": [
+    "osm",
+    "corner"
+   ]
+  },
+  {
+   "name": "Platforms",
+   "classification": "Photo-derived estimate",
+   "value": "Two side platforms and half-height screens",
+   "limit": "Screen spacing, markings, tiled floor and clock positions are illustrative. No door match.",
+   "sources": [
+    "platform",
+    "doors",
+    "inside"
+   ]
+  },
+  {
+   "name": "Supporting frame",
+   "classification": "Illustrative assumption",
+   "value": "Concourse +8.2 m and fenced stair beneath the end",
+   "limit": "The cage is visible in the south view. Internal circulation and concrete support locations are illustrative.",
+   "sources": [
+    "end",
+    "corner"
+   ]
+  },
+  {
+   "name": "Railway",
+   "classification": "Illustrative assumption",
+   "value": "3.8 m display centres · 1.067 m kit gauge",
+   "limit": "Graphic frame fitted to W1 and the mapped track pair. No change to the timetable. Grade, contact wire, pier placement and clearance are illustrative.",
+   "sources": [
+    "kit",
+    "osm",
+    "train"
+   ]
+  },
+  {
+   "name": "As-built sources",
+   "classification": "Unknown",
+   "value": "No verified reusable BIM, CAD or measured sections located",
+   "limit": "Earlier planning and contract evidence do not specify the completed appearance. Uncalibrated views support multi-view modelling only.",
+   "sources": [
+    "jica",
+    "contract"
+   ]
+  }
+ ]
+}

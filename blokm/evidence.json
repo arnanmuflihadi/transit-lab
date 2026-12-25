@@ -1,0 +1,350 @@
+{
+ "station": {
+  "name": "Blok M",
+  "node": "n6196107726",
+  "lonlat": [
+   106.7981332,
+   -6.2444643
+  ],
+  "axis": 0.28,
+  "footprint": {
+   "id": "w661773063",
+   "ring": [
+    [
+     106.7982593,
+     -6.2454304
+    ],
+    [
+     106.7979712,
+     -6.2454292
+    ],
+    [
+     106.7979733,
+     -6.2449373
+    ],
+    [
+     106.7979773,
+     -6.2439715
+    ],
+    [
+     106.7979777,
+     -6.2438821
+    ],
+    [
+     106.7979779,
+     -6.2438175
+    ],
+    [
+     106.7979974,
+     -6.2438176
+    ],
+    [
+     106.798266,
+     -6.2438186
+    ],
+    [
+     106.7982658,
+     -6.2438629
+    ],
+    [
+     106.7982614,
+     -6.2449165
+    ],
+    [
+     106.7982593,
+     -6.2454304
+    ]
+   ],
+   "axis": 0.24,
+   "length": 178.22,
+   "width": 31.88
+  },
+  "tracks": [
+   "w898547118",
+   "w898547116"
+  ],
+  "entrances": [
+   {
+    "id": "n12029431503",
+    "label": "E",
+    "lonlat": [
+     106.7985714,
+     -6.2436934
+    ]
+   },
+   {
+    "id": "n12029431504",
+    "label": "F",
+    "lonlat": [
+     106.7982898,
+     -6.2435181
+    ]
+   },
+   {
+    "id": "n12029431513",
+    "label": null,
+    "lonlat": [
+     106.7979773,
+     -6.2439715
+    ]
+   },
+   {
+    "id": "n12029431514",
+    "label": "D",
+    "lonlat": [
+     106.7982614,
+     -6.2449165
+    ]
+   },
+   {
+    "id": "n12033476987",
+    "label": null,
+    "lonlat": [
+     106.7979777,
+     -6.2438821
+    ]
+   },
+   {
+    "id": "n12033477003",
+    "label": "A",
+    "lonlat": [
+     106.7979733,
+     -6.2449373
+    ]
+   },
+   {
+    "id": "n12033477013",
+    "label": null,
+    "lonlat": [
+     106.7979974,
+     -6.2438176
+    ]
+   }
+  ],
+  "classification": "elevated",
+  "facade": "Garden palette in green, grey and white",
+  "roof": "Membrane roof",
+  "platform": "three tracks reported, edge layout unverified",
+  "published_m": "175 × 26. Platform +14, roof +25.",
+  "photo": {
+   "page": "https://commons.wikimedia.org/wiki/File:Blok_M_MRT_Station_1.jpg",
+   "use": "link only",
+   "author": "Slleong",
+   "date": "13 November 2022, 19:32:03",
+   "license": "CC0"
+  },
+  "uncertainty": "Published scope may differ from OSM. Entrances within 255 m are candidates. Cladding, dimensions and clearances require confirmation."
+ },
+ "sources": {
+  "profile": {
+   "title": "PT MRT Jakarta · Blok M BCA station design",
+   "url": "https://landingpage-dev.jakartamrt.co.id/id/stasiun/stasiun-blok-m-bca",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Link only"
+  },
+  "core": {
+   "title": "JakSim · central Jakarta and southern extension",
+   "url": "https://github.com/alexandephilia/JakSim",
+   "publication": "2026-12-05T04:52:30.000Z",
+   "observed": "2026-12-20",
+   "rights": "OpenStreetMap contributors, ODbL. Overpass API extract (JakPus + JakBar + JakSel).",
+   "sha256": "ac747abcaefe5297bea1a6e64ce256bbc0cc623de8c02e1ccfc0e2378ee4119f"
+  },
+  "osm": {
+   "title": "© OpenStreetMap contributors · Java",
+   "url": "https://www.openstreetmap.org/way/661773063",
+   "publication": "2026-12-06T21:21:20Z",
+   "observed": "2026-12-20",
+   "rights": "ODbL 1.0",
+   "sha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9",
+   "frame": [
+    106.82752125,
+    -6.1836195,
+    110672.31793973382,
+    110574
+   ],
+   "coordinates": "WGS84 longitude, latitude. Native x east and z south in model metres."
+  },
+  "kit": {
+   "title": "JIRE · rail kit and display frame",
+   "url": "site.json",
+   "publication": "Local model",
+   "observed": "2026-12-20",
+   "rights": "Internal study"
+  },
+  "street": {
+   "title": "Griff88 · Blok M MRT Station, Panglima Polim Rd",
+   "url": "https://commons.wikimedia.org/wiki/File:Blok_M_MRT_Station,_Panglima_Polim_Rd.jpg",
+   "publication": "12 November 2023, 15:44:08",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Blok_M_MRT_Station,_Panglima_Polim_Rd.jpg",
+   "sha256": "e42e62034b97caa54d71eb5e114640304bdacd1a30f7dc647a87ee592fc785dd",
+   "previewSha256": "7ba81c86319d4ea65366b4e4ee4e4d97f633ca8e41936fc0a9fd66247a361de1",
+   "author": "Griff88"
+  },
+  "platform": {
+   "title": "Griff88 · Blok M MRT Platform Nov 2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Blok_M_MRT_Platform_Nov_2023.jpg",
+   "publication": "12 November 2023, 16:16:50",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Blok_M_MRT_Platform_Nov_2023.jpg",
+   "sha256": "5ea50c18618de68a700bebc8aaab6c61aa5fc206593a266ce77dfda7027ef257",
+   "previewSha256": "5d369e0152998a07018e5948ef327309f41f46aaafd1d656d90396cfaed850a9",
+   "author": "Griff88"
+  },
+  "plaza": {
+   "title": "NFarras · Entrance of Blok M MRT Station from Blok M Plaza",
+   "url": "https://commons.wikimedia.org/wiki/File:Entrance_of_Blok_M_MRT_Station_from_Blok_M_Plaza.jpg",
+   "publication": "7 August 2022, 12:33:08",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Entrance_of_Blok_M_MRT_Station_from_Blok_M_Plaza.jpg",
+   "sha256": "478ddf3246c145d2e1ab4197a3fa028c6c6f39883a1e86639d8be3e8750de27a",
+   "previewSha256": "f2351c8fe5309f8d821b840e54aae817a7defe621439a3ef42b1537d9b7a2cc0",
+   "author": "NFarras"
+  },
+  "hall": {
+   "title": "VulcanSphere · Blok M Plaza MRT Access",
+   "url": "https://commons.wikimedia.org/wiki/File:Blok_M_Plaza_MRT_Access.jpg",
+   "publication": "23 June 2019, 15:11:43",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Blok_M_Plaza_MRT_Access.jpg",
+   "sha256": "95be8a4f75d46a133e132916888dd998ca14ce5f1908929b56ca6c5e0f6eda7c",
+   "previewSha256": "12ef6f4d4e3f9cac98a1b17c709e03a3b79284535cd6db40f4f49347d377504b",
+   "author": "VulcanSphere"
+  },
+  "train": {
+   "title": "VulcanSphere · Ratangga in the front of Plaza Blok M",
+   "url": "https://commons.wikimedia.org/wiki/File:Ratangga_in_the_front_of_Plaza_Blok_M.jpg",
+   "publication": "29 March 2019, 16:28:12",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Ratangga_in_the_front_of_Plaza_Blok_M.jpg",
+   "sha256": "2e46f413e8e4d376b32fb8aa9fcf5388fea3adc648fb7bd626a7be0707f22975",
+   "previewSha256": "b6c2187601c23b69270c0374c9166fd9807ca22ffe01054600d997643ceeb492",
+   "author": "VulcanSphere"
+  },
+  "truss": {
+   "title": "Slleong · Blok M MRT Station 1",
+   "url": "https://commons.wikimedia.org/wiki/File:Blok_M_MRT_Station_1.jpg",
+   "publication": "13 November 2022, 19:32:03",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/publicdomain/zero/1.0/ · resized only",
+   "image": "ref/Blok_M_MRT_Station_1.jpg",
+   "sha256": "8eb4acb0fd232c00c44dbfdb624ef7f8c423312dcc3bdb98ea90fa147832798e",
+   "previewSha256": "57c56cc8363720b881933d25111f0e7bd379fd2c23e42ca71fd1880a69d11e91",
+   "author": "Slleong"
+  },
+  "night": {
+   "title": "VulcanSphere · Jakarta MRT Blok M MRT Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Blok_M_MRT_Station.jpg",
+   "publication": "25 March 2019, 18:44:27",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_Blok_M_MRT_Station.jpg",
+   "sha256": "ba9aa2ae6beff7ce326101f5d4e1a9e23ce491c22886adfb4e90833ca234aa5b",
+   "previewSha256": "b1fc9be59350190469aa372aa0db362cdb7547ee993097da1ca60841a1b32e28",
+   "author": "VulcanSphere"
+  }
+ },
+ "parameters": [
+  {
+   "name": "Site and contract",
+   "classification": "Official design specification",
+   "value": "Elevated Blok M BCA · park-inspired green, grey and white",
+   "limit": "The design page includes future tense. No approved as-built drawings or licensed BIM established.",
+   "sources": [
+    "profile"
+   ]
+  },
+  {
+   "name": "Envelope",
+   "classification": "Official design specification",
+   "value": "Published station 175 × 26 m. Platform +14 m and roof +25 m above street.",
+   "limit": "The modeled shell follows the distinct OSM envelope. Design elevations referenced to a single model street datum.",
+   "sources": [
+    "profile"
+   ]
+  },
+  {
+   "name": "Geographic fit",
+   "classification": "Secondary-source specification",
+   "value": "Mapped footprint 178.22 × 31.88 m, 0.24° east of north. Track axis 0.28°.",
+   "limit": "Original and native centroid estimates differ by 0.17 m. Stop and entrance nodes remain independent.",
+   "sources": [
+    "osm",
+    "core"
+   ]
+  },
+  {
+   "name": "Roof",
+   "classification": "Photo-derived estimate",
+   "value": "Two light membrane vaults with white branch supports, cross bracing and suspended lights",
+   "limit": "The 152.22 m roof length, arch profile, structural spacing and symmetry are interpreted. No measured aerial match.",
+   "sources": [
+    "profile",
+    "platform",
+    "truss",
+    "train"
+   ]
+  },
+  {
+   "name": "Street",
+   "classification": "Photo-derived estimate",
+   "value": "Green end panels, recessed glazing, concrete viaduct and covered stairs",
+   "limit": "Partial elevation. Side panel rhythm, lettering and the far end remain inferred.",
+   "sources": [
+    "street"
+   ]
+  },
+  {
+   "name": "Platform",
+   "classification": "Official design specification",
+   "value": "Half-height screens around 1.3 m and a centre storage track",
+   "limit": "The end point and connecting legs come from mapped ways. No switch operations are simulated.",
+   "sources": [
+    "profile",
+    "platform",
+    "night",
+    "osm"
+   ]
+  },
+  {
+   "name": "Fitted tracks",
+   "classification": "Illustrative assumption",
+   "value": "Two island platforms. Rail level +12.90 m and centre spacing 12.50 m.",
+   "limit": "Tactile lines, column positions and door spacing are visual approximations. M1 operation is illustrative.",
+   "sources": [
+    "truss",
+    "train",
+    "kit"
+   ]
+  },
+  {
+   "name": "Access",
+   "classification": "Secondary-source specification",
+   "value": "Six matched stair ways, seven candidate entrances. U and V are review labels.",
+   "limit": "The operator describes five access choices. Links and stairs need not correspond one-to-one. Plaza photos document the interior connection only.",
+   "sources": [
+    "osm",
+    "profile",
+    "plaza",
+    "hall"
+   ]
+  },
+  {
+   "name": "Open questions",
+   "classification": "Unknown",
+   "value": "Surveyed clearances, curb lines, exact entrance identities and roof connections",
+   "limit": "No transfer or boarding inferences from this model.",
+   "sources": [
+    "street",
+    "core"
+   ]
+  }
+ ]
+}
