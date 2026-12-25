@@ -1,0 +1,63 @@
+{
+ "streets": {
+  "corners": 782027,
+  "pieces": 873562,
+  "km": 22907,
+  "kmBefore": 22907,
+  "kmClosed": 5481,
+  "kmSmallIslandsCountedClosed": 140.7,
+  "bytes": 3766806
+ },
+ "bus": {
+  "stops": 7868,
+  "patterns": 655,
+  "trips": 65218,
+  "bytes": 182329
+ },
+ "places": {
+  "count": 39419,
+  "bytes": 160687
+ },
+ "cells": {
+  "count": 2947,
+  "people": 5613587.635,
+  "bytes": 123856
+ },
+ "cells8": {
+  "count": 421,
+  "people": 5619661.6882,
+  "bytes": 19182
+ },
+ "stations": 1849,
+ "unavailable": 1626,
+ "files": {
+  "bus.json.gz": {
+   "bytes": 182329,
+   "sha256": "6995022ba3fb3175efd9f158efd7c0d189a5fb7313264acbc09c9232b5d13f54"
+  },
+  "cells8.json.gz": {
+   "bytes": 19182,
+   "sha256": "b9e4baa8c28576765fdab9f8100ce05ace5419ed0fafaf69efdc44d156d391d3"
+  },
+  "cells9.json.gz": {
+   "bytes": 123856,
+   "sha256": "46d0027394b9da702a0d02bbf20c4509bd493701d9c0744c3deea3c2128265d8"
+  },
+  "places.json.gz": {
+   "bytes": 160687,
+   "sha256": "7086b1e34641d396a9fa35c8e9bb7a9868d03d230b43c4c307d6ab83225bdc11"
+  },
+  "stations.json.gz": {
+   "bytes": 1849,
+   "sha256": "b368a658c12307604af0eb21a99be8ab85971ea166696d01ed335a57a9a05d01"
+  },
+  "streets.bin.gz": {
+   "bytes": 3766806,
+   "sha256": "f13d893121c403c7d58fcd30cfda37944b37600fa8ed156599a23bcc17e71756"
+  },
+  "unavailable.json.gz": {
+   "bytes": 1626,
+   "sha256": "396f4fd0315fc11b8cf3a0531ca091399ecbfdace3d417a044d22ffb860880e5"
+  }
+ }
+}

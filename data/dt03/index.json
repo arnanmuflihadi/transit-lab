@@ -1,0 +1,40 @@
+{
+ "schema": "dt03-map-1",
+ "origin": [
+  106.82752125,
+  -6.1836195,
+  110672.31793973382,
+  110574
+ ],
+ "q": 0.5,
+ "size": 840,
+ "range": [
+  -17,
+  -9,
+  8,
+  23
+ ],
+ "tiles": 858,
+ "bytes": 41132980,
+ "largestTile": 139617,
+ "features": {
+  "r": 203130,
+  "w": 783,
+  "l": 1252,
+  "a": 879,
+  "b": 1401631
+ },
+ "columns": {
+  "b": "id, name, outer ring",
+  "r": "id, class, width m, layer, name, line",
+  "l": "id, class, layer, name, line",
+  "w": "id, class, name, line",
+  "a": "id, name, outer ring"
+ },
+ "source": "https://download.geofabrik.de/asia/indonesia/java/java-261206.osm.pbf",
+ "sourceDate": "2026-12-06T21:21:20Z",
+ "osmSha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9",
+ "licence": "© OpenStreetMap contributors, ODbL 1.0",
+ "roadWidths": "width tag, else a default by class",
+ "leftOut": "tunnels and anything tagged underground"
+}

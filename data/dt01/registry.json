@@ -1,0 +1,1427 @@
+{
+ "schema": "dt01-registry-1",
+ "milestone": "MRT-DT01",
+ "route": "M1",
+ "build": "JIRE-MRT22 assets: JIRE-MRT21 with the ASEAN to Senayan ramp reshaped",
+ "crs": {
+  "geographic": "WGS 84, EPSG:4326",
+  "local": {
+   "origin": [
+    106.82752125,
+    -6.1836195
+   ],
+   "metresPerDegree": [
+    110672.31793973382,
+    110574
+   ],
+   "axes": "x east, z south, y up"
+  },
+  "check": {
+   "against": "UTM 48S, EPSG:32748",
+   "localLengthM": 15036.02,
+   "utmLengthM": 15038.19
+  }
+ },
+ "vertical": {
+  "ground": "metres above EGM2008, estimated",
+  "railway": "metres above street level at the nearest stations",
+  "absoluteRailway": "ground estimate plus height above street. Derived. Never a surveyed level"
+ },
+ "statuses": [
+  "observed",
+  "officially documented",
+  "derived",
+  "illustrative assumption",
+  "unavailable"
+ ],
+ "stations": [
+  {
+   "id": "lebak",
+   "order": 0,
+   "name": "Lebak Bulus",
+   "asset": "lebak:station",
+   "type": "elevated",
+   "stops": {
+    "M1:0": "M1-0-0",
+    "M1:1": "M1-1-0"
+   },
+   "lonLat": {
+    "value": [
+     106.7749355,
+     -6.2892744
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -5819.786843099995,
+     11682.684912600023
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 0,
+   "bearingDeg": {
+    "value": 90,
+    "status": "observed",
+    "source": "mapped outline"
+   },
+   "lengthM": null,
+   "widthM": null,
+   "platformAboveStreetM": {
+    "value": 12.45,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, +12.45 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": 12.45,
+   "railAboveStreetM": {
+    "value": 11.35,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 7,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "fatmawati",
+   "order": 1,
+   "name": "Fatmawati",
+   "asset": "fatmawati:station",
+   "type": "elevated",
+   "stops": {
+    "M1:0": "M1-0-1",
+    "M1:1": "M1-1-1"
+   },
+   "lonLat": {
+    "value": [
+     106.79245427194398,
+     -6.292466838924399
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -3880.9437446019106,
+     12035.685654226529
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": -0.0076947929075674715,
+   "bearingDeg": {
+    "value": 90.44,
+    "status": "observed",
+    "source": "mapped outline"
+   },
+   "lengthM": 175,
+   "widthM": 22.3,
+   "platformAboveStreetM": {
+    "value": 25.6,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, +25.6 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": 25.6,
+   "railAboveStreetM": {
+    "value": 24.5,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 4,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "cipete",
+   "order": 2,
+   "name": "Cipete Raya Tuku",
+   "asset": "cipete:station",
+   "type": "elevated",
+   "stops": {
+    "M1:0": "M1-0-2",
+    "M1:1": "M1-1-2"
+   },
+   "lonLat": {
+    "value": [
+     106.79730892457052,
+     -6.278404059632273
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -3343.6680856308085,
+     10480.70789677902
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 1.2969541671569864,
+   "bearingDeg": {
+    "value": 15.69,
+    "status": "observed",
+    "source": "mapped outline"
+   },
+   "lengthM": 175,
+   "widthM": 22.3,
+   "platformAboveStreetM": {
+    "value": 16.3,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, +16.3 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": 16.3,
+   "railAboveStreetM": {
+    "value": 15.2,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 6,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "nawi",
+   "order": 3,
+   "name": "Haji Nawi",
+   "asset": "nawi:station",
+   "type": "elevated",
+   "stops": {
+    "M1:0": "M1-0-3",
+    "M1:1": "M1-1-3"
+   },
+   "lonLat": {
+    "value": [
+     106.79733015868055,
+     -6.266650609626327
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -3341.3180574543585,
+     9181.081915821469
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 1.514596724880679,
+   "bearingDeg": {
+    "value": 3.22,
+    "status": "observed",
+    "source": "mapped outline"
+   },
+   "lengthM": 167.24,
+   "widthM": 24.92,
+   "platformAboveStreetM": {
+    "value": 16.3,
+    "unit": "m",
+    "status": "illustrative assumption",
+    "source": "No published level found. Estimated."
+   },
+   "publishedPlatformM": null,
+   "railAboveStreetM": {
+    "value": 15.2,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 5,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "bloka",
+   "order": 4,
+   "name": "Blok A",
+   "asset": "bloka:station",
+   "type": "elevated",
+   "stops": {
+    "M1:0": "M1-0-4",
+    "M1:1": "M1-1-4"
+   },
+   "lonLat": {
+    "value": [
+     106.79714545033568,
+     -6.25576920931995
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -3361.7601581247545,
+     7977.88195834412
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 1.4697417631044247,
+   "bearingDeg": {
+    "value": 5.79,
+    "status": "observed",
+    "source": "mapped outline"
+   },
+   "lengthM": 166.5,
+   "widthM": 22.67,
+   "platformAboveStreetM": {
+    "value": 16.3,
+    "unit": "m",
+    "status": "illustrative assumption",
+    "source": "No published level found. Estimated."
+   },
+   "publishedPlatformM": null,
+   "railAboveStreetM": {
+    "value": 15.2,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 4,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "blokm",
+   "order": 5,
+   "name": "Blok M BCA",
+   "asset": "blokm:station",
+   "type": "elevated",
+   "stops": {
+    "M1:0": "M1-0-5",
+    "M1:1": "M1-1-5"
+   },
+   "lonLat": {
+    "value": [
+     106.79811861091777,
+     -6.244623944010194
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -3254.0582207761113,
+     6745.505391983286
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 1.5666075365901102,
+   "bearingDeg": {
+    "value": 0.24,
+    "status": "observed",
+    "source": "mapped outline"
+   },
+   "lengthM": 178.22,
+   "widthM": 31.88,
+   "platformAboveStreetM": {
+    "value": 14,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, +14 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": 14,
+   "railAboveStreetM": {
+    "value": 12.9,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 7,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "asean",
+   "order": 6,
+   "name": "ASEAN",
+   "asset": "asean:station",
+   "type": "elevated",
+   "stops": {
+    "M1:0": "M1-0-6",
+    "M1:1": "M1-1-6"
+   },
+   "lonLat": {
+    "value": [
+     106.79844524036888,
+     -6.238693464306794
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -3217.9093823140897,
+     6089.748529259513
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 1.5734143206728881,
+   "bearingDeg": {
+    "value": 359.85,
+    "status": "observed",
+    "source": "mapped outline"
+   },
+   "lengthM": 163.92,
+   "widthM": 24.96,
+   "platformAboveStreetM": {
+    "value": 14,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, +14 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": 14,
+   "railAboveStreetM": {
+    "value": 12.9,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 3,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "senayan",
+   "order": 7,
+   "name": "Senayan Mastercard",
+   "asset": "senayan:station",
+   "type": "underground",
+   "stops": {
+    "M1:0": "M1-0-7",
+    "M1:1": "M1-1-7"
+   },
+   "lonLat": {
+    "value": [
+     106.8024926,
+     -6.2267337
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -2769.9787104034353,
+     4767.309550799974
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 0.6703809656910219,
+   "bearingDeg": {
+    "value": 51.59,
+    "status": "derived",
+    "source": "mapped tracks"
+   },
+   "lengthM": 200,
+   "widthM": 19,
+   "platformAboveStreetM": {
+    "value": -14,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, -14 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": -14,
+   "railAboveStreetM": {
+    "value": -15.1,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 4,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "istora",
+   "order": 8,
+   "name": "Istora Mandiri",
+   "asset": "istora:station",
+   "type": "underground",
+   "stops": {
+    "M1:0": "M1-0-8",
+    "M1:1": "M1-1-8"
+   },
+   "lonLat": {
+    "value": [
+     106.8086229,
+     -6.22239
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -2091.5241997364374,
+     4287.009267000005
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 0.6134832320760069,
+   "bearingDeg": {
+    "value": 54.85,
+    "status": "derived",
+    "source": "mapped tracks"
+   },
+   "lengthM": 220,
+   "widthM": 20,
+   "platformAboveStreetM": {
+    "value": -15,
+    "unit": "m",
+    "status": "illustrative assumption",
+    "source": "Published only as about 15 m deep."
+   },
+   "publishedPlatformM": null,
+   "railAboveStreetM": {
+    "value": -16.1,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 4,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "benhil",
+   "order": 9,
+   "name": "Bendungan Hilir",
+   "asset": "benhil:station",
+   "type": "underground",
+   "stops": {
+    "M1:0": "M1-0-9",
+    "M1:1": "M1-1-9"
+   },
+   "lonLat": {
+    "value": [
+     106.8179484,
+     -6.2150263
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -1059.4494987891437,
+     3472.7755032000077
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 0.7120943348136864,
+   "bearingDeg": {
+    "value": 49.2,
+    "status": "derived",
+    "source": "mapped tracks"
+   },
+   "lengthM": 200,
+   "widthM": 19.3,
+   "platformAboveStreetM": {
+    "value": -16.6,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, -16.6 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": -16.6,
+   "railAboveStreetM": {
+    "value": -17.7,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 3,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "setia",
+   "order": 10,
+   "name": "Setiabudi Astra",
+   "asset": "setia:station",
+   "type": "underground",
+   "stops": {
+    "M1:0": "M1-0-10",
+    "M1:1": "M1-1-10"
+   },
+   "lonLat": {
+    "value": [
+     106.8216945,
+     -6.2090648
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -644.8599285550237,
+     2813.5886022000373
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 1.2255702007504181,
+   "bearingDeg": {
+    "value": 19.78,
+    "status": "derived",
+    "source": "mapped tracks"
+   },
+   "lengthM": 200,
+   "widthM": 19.4,
+   "platformAboveStreetM": {
+    "value": -16.6,
+    "unit": "m",
+    "status": "illustrative assumption",
+    "source": "No published level found. Borrowed from Bendungan Hilir."
+   },
+   "publishedPlatformM": null,
+   "railAboveStreetM": {
+    "value": -17.7,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 4,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "dukuh",
+   "order": 11,
+   "name": "Dukuh Atas BNI",
+   "asset": "dukuh:station",
+   "type": "underground",
+   "stops": {
+    "M1:0": "M1-0-11",
+    "M1:1": "M1-1-11"
+   },
+   "lonLat": {
+    "value": [
+     106.822788,
+     -6.2007957
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -523.8397488883581,
+     1899.2411387999728
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 1.3896311504378853,
+   "bearingDeg": {
+    "value": 10.38,
+    "status": "derived",
+    "source": "mapped tracks"
+   },
+   "lengthM": 200,
+   "widthM": 20,
+   "platformAboveStreetM": {
+    "value": -24,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, -24 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": -24,
+   "railAboveStreetM": {
+    "value": -25.1,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 5,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  },
+  {
+   "id": "hi",
+   "order": 12,
+   "name": "Bundaran HI Bank Jakarta",
+   "asset": "hi:station",
+   "type": "underground",
+   "stops": {
+    "M1:0": "M1-0-12",
+    "M1:1": "M1-1-12"
+   },
+   "lonLat": {
+    "value": [
+     106.8230084,
+     -6.1918644
+    ],
+    "status": "observed",
+    "source": "OpenStreetMap, ODbL 1.0"
+   },
+   "local": {
+    "value": [
+     -499.4475700140589,
+     911.6715726000245
+    ],
+    "unit": "m",
+    "status": "derived",
+    "source": "local metric frame"
+   },
+   "theta": 1.5791739072044693,
+   "bearingDeg": {
+    "value": 359.52,
+    "status": "derived",
+    "source": "mapped tracks"
+   },
+   "lengthM": 210,
+   "widthM": 20,
+   "platformAboveStreetM": {
+    "value": -18,
+    "unit": "m",
+    "status": "officially documented",
+    "source": "MRT Jakarta, -18 m; see docs/ooda/jire-mrt-line/registry.md"
+   },
+   "publishedPlatformM": -18,
+   "railAboveStreetM": {
+    "value": -19.1,
+    "unit": "m",
+    "status": "derived",
+    "source": "platform less 1.1 m, assumed platform edge height"
+   },
+   "groundM": {
+    "unit": "m above EGM2008",
+    "status": "derived",
+    "source": "data/dt01/elevation.json, sampled when read"
+   },
+   "entrances": 6,
+   "validation": "owner approved, no survey",
+   "evidence": "docs/ooda (see docs/ooda/jire-mrt-line/registry.md)"
+  }
+ ],
+ "tracks": {
+  "M1:0": {
+   "side": 1,
+   "lengthM": 15044.05,
+   "stops": [
+    {
+     "stop": "M1-0-0",
+     "station": "lebak",
+     "trackM": 269.999,
+     "stopOffsetM": 0.04,
+     "centreM": 270.054
+    },
+    {
+     "stop": "M1-0-1",
+     "station": "fatmawati",
+     "trackM": 2282.65,
+     "stopOffsetM": 0.31,
+     "centreM": 2281.597
+    },
+    {
+     "stop": "M1-0-2",
+     "station": "cipete",
+     "trackM": 4103.654,
+     "stopOffsetM": 0.64,
+     "centreM": 4098.773
+    },
+    {
+     "stop": "M1-0-3",
+     "station": "nawi",
+     "trackM": 5401.516,
+     "stopOffsetM": 0.03,
+     "centreM": 5406.423
+    },
+    {
+     "stop": "M1-0-4",
+     "station": "bloka",
+     "trackM": 6622.665,
+     "stopOffsetM": 1.2,
+     "centreM": 6623.779
+    },
+    {
+     "stop": "M1-0-5",
+     "station": "blokm",
+     "trackM": 7882.213,
+     "stopOffsetM": 0.72,
+     "centreM": 7864.493
+    },
+    {
+     "stop": "M1-0-6",
+     "station": "asean",
+     "trackM": 8513.567,
+     "stopOffsetM": 0.17,
+     "centreM": 8522.475
+    },
+    {
+     "stop": "M1-0-7",
+     "station": "senayan",
+     "trackM": 10023.726,
+     "stopOffsetM": 0.08,
+     "centreM": 10023.485
+    },
+    {
+     "stop": "M1-0-8",
+     "station": "istora",
+     "trackM": 10854.944,
+     "stopOffsetM": 0.31,
+     "centreM": 10855.24
+    },
+    {
+     "stop": "M1-0-9",
+     "station": "benhil",
+     "trackM": 12171.053,
+     "stopOffsetM": 0.03,
+     "centreM": 12171.2
+    },
+    {
+     "stop": "M1-0-10",
+     "station": "setia",
+     "trackM": 12960.938,
+     "stopOffsetM": 0.29,
+     "centreM": 12960.938
+    },
+    {
+     "stop": "M1-0-11",
+     "station": "dukuh",
+     "trackM": 13886.627,
+     "stopOffsetM": 2.77,
+     "centreM": 13886.622
+    },
+    {
+     "stop": "M1-0-12",
+     "station": "hi",
+     "trackM": 14879.123,
+     "stopOffsetM": 1.67,
+     "centreM": 14879.013
+    }
+   ],
+   "dwellS": {
+    "value": 35,
+    "unit": "s",
+    "status": "derived",
+    "source": "middle of JICA, MRT East-West Line study, table 4.3-8, off-peak"
+   },
+   "scheduledRunS": [
+    140,
+    143,
+    110,
+    109,
+    108,
+    81,
+    120,
+    91,
+    112,
+    89,
+    95,
+    99
+   ],
+   "scheduleStatus": "calculated with the MRT-DT06 train model, pace tested on published departures",
+   "turn": {
+    "at": "M1-0-12",
+    "seconds": 150,
+    "to": [
+     "M1:1"
+    ],
+    "status": "illustrative assumption"
+   }
+  },
+  "M1:1": {
+   "side": -1,
+   "lengthM": 15029.6,
+   "stops": [
+    {
+     "stop": "M1-1-12",
+     "station": "hi",
+     "trackM": 14864.715,
+     "stopOffsetM": 1.74,
+     "centreM": 14864.591
+    },
+    {
+     "stop": "M1-1-11",
+     "station": "dukuh",
+     "trackM": 13875.258,
+     "stopOffsetM": 2.83,
+     "centreM": 13875.204
+    },
+    {
+     "stop": "M1-1-10",
+     "station": "setia",
+     "trackM": 12951.712,
+     "stopOffsetM": 0.53,
+     "centreM": 12951.863
+    },
+    {
+     "stop": "M1-1-9",
+     "station": "benhil",
+     "trackM": 12169.075,
+     "stopOffsetM": 0.94,
+     "centreM": 12169.307
+    },
+    {
+     "stop": "M1-1-8",
+     "station": "istora",
+     "trackM": 10854.512,
+     "stopOffsetM": 0.29,
+     "centreM": 10854.816
+    },
+    {
+     "stop": "M1-1-7",
+     "station": "senayan",
+     "trackM": 10022.323,
+     "stopOffsetM": 0.41,
+     "centreM": 10022.277
+    },
+    {
+     "stop": "M1-1-6",
+     "station": "asean",
+     "trackM": 8507.311,
+     "stopOffsetM": 0.11,
+     "centreM": 8516.2
+    },
+    {
+     "stop": "M1-1-5",
+     "station": "blokm",
+     "trackM": 7872.684,
+     "stopOffsetM": 0.33,
+     "centreM": 7854.847
+    },
+    {
+     "stop": "M1-1-4",
+     "station": "bloka",
+     "trackM": 6616.795,
+     "stopOffsetM": 0.86,
+     "centreM": 6617.931
+    },
+    {
+     "stop": "M1-1-3",
+     "station": "nawi",
+     "trackM": 5395.589,
+     "stopOffsetM": 0.67,
+     "centreM": 5400.538
+    },
+    {
+     "stop": "M1-1-2",
+     "station": "cipete",
+     "trackM": 4098.622,
+     "stopOffsetM": 0.16,
+     "centreM": 4093.71
+    },
+    {
+     "stop": "M1-1-1",
+     "station": "fatmawati",
+     "trackM": 2282.543,
+     "stopOffsetM": 0.61,
+     "centreM": 2281.49
+    },
+    {
+     "stop": "M1-1-0",
+     "station": "lebak",
+     "trackM": 269.986,
+     "stopOffsetM": 0.06,
+     "centreM": 270.039
+    }
+   ],
+   "dwellS": {
+    "value": 35,
+    "unit": "s",
+    "status": "derived",
+    "source": "middle of JICA, MRT East-West Line study, table 4.3-8, off-peak"
+   },
+   "scheduledRunS": [
+    98,
+    95,
+    89,
+    113,
+    90,
+    123,
+    81,
+    109,
+    109,
+    110,
+    147,
+    137
+   ],
+   "scheduleStatus": "calculated with the MRT-DT06 train model, pace tested on published departures",
+   "turn": {
+    "at": "M1-1-0",
+    "seconds": 150,
+    "to": [
+     "M1:0"
+    ],
+    "status": "illustrative assumption"
+   }
+  }
+ },
+ "sections": [
+  [
+   "lebak",
+   0
+  ],
+  [
+   "fatmawati",
+   665
+  ],
+  [
+   "cipete",
+   1469
+  ],
+  [
+   "nawi",
+   2005
+  ],
+  [
+   "bloka",
+   2388
+  ],
+  [
+   "blokm",
+   2800
+  ],
+  [
+   "asean",
+   3243
+  ],
+  [
+   "senayan",
+   3431
+  ],
+  [
+   "istora",
+   4024
+  ],
+  [
+   "benhil",
+   4262
+  ],
+  [
+   "setia",
+   4606
+  ],
+  [
+   "dukuh",
+   4899
+  ],
+  [
+   "hi",
+   5282
+  ]
+ ],
+ "assets": [
+  {
+   "id": "lebak:station",
+   "path": "lebak-rail/lebak-city.glb",
+   "sha256": "a03e14f5e24d8be9e0e9a1fc964f4b837dd2f831dc4799045e7559504fc31d51",
+   "bytes": 4300684,
+   "version": "LB-04",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "lebak:railway",
+   "path": "lebak-rail/lebak-link.glb",
+   "sha256": "ed47f8026bb0e84852beb3fe2571ef6d6bad723b5cd072e02452062ceba19d42",
+   "bytes": 23135268,
+   "version": "LB-04",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "fatmawati:station",
+   "path": "fatma-rail/fatmawati-city.glb",
+   "sha256": "18a74ec8876e58a539c24d51824e23551641d523fb7d9408d0e297e256b3e912",
+   "bytes": 3830472,
+   "version": "FT-03",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "fatmawati:railway",
+   "path": "fatma-rail/fatmawati-link.glb",
+   "sha256": "2832d15ce734c79e9c19317a799e159157dda97025638fdbe85977a0d8c843d2",
+   "bytes": 12343108,
+   "version": "FT-03",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "cipete:station",
+   "path": "cipete-rail/cipete-city.glb",
+   "sha256": "d57c59babe385c44d5a0ee7d21f72983634379d43b2332e425ed11b3a058a236",
+   "bytes": 2618820,
+   "version": "CR-01",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "cipete:railway",
+   "path": "cipete-rail/cipete-link.glb",
+   "sha256": "e40dee15701cf6c827bb57f1e89fecf6a2ade73cb37181a51bdddf14d77815b8",
+   "bytes": 19563344,
+   "version": "CR-01",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "nawi:station",
+   "path": "nawi-rail/nawi-city.glb",
+   "sha256": "788106376b4a0794aeb62014ebb78e798c72c2e6e14b5bf0f74cdfed22c7f925",
+   "bytes": 2777444,
+   "version": "HN-01",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "nawi:railway",
+   "path": "nawi-rail/nawi-link.glb",
+   "sha256": "4929f17c2754ba091797fee03309a39b859e1e51d218ffcf4d833aa302cb6b40",
+   "bytes": 13694028,
+   "version": "HN-01",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "bloka:station",
+   "path": "bloka/bloka-city.glb",
+   "sha256": "5147c6137f4463c04382da6dc8f84a5452ed654c412d644de34041b3bb2c1805",
+   "bytes": 3874344,
+   "version": "BA-01",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "bloka:railway",
+   "path": "bloka/bloka-link.glb",
+   "sha256": "1d8abfcc18647cb3e5da743ce8a71961b390226032a8d207f234b2dade074ef0",
+   "bytes": 14781020,
+   "version": "BA-01",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "blokm:station",
+   "path": "blokm/blokm-city.glb",
+   "sha256": "fe57be2b35b51ccd09c124f52dfe2e920dc1f60aa2cbd7732f025d97483f84d3",
+   "bytes": 5971888,
+   "version": "BM-01",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "blokm:railway",
+   "path": "blokm/blokm-link.glb",
+   "sha256": "3f482db161a665d9d4686b0b4742264501f7b397348018ac8025d3b170513016",
+   "bytes": 19339336,
+   "version": "BM-01",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "asean:station",
+   "path": "asean/asean-city.glb",
+   "sha256": "9162caf7963f669e013cb0eb99d32ce6bdb87d366368e1c065d6ae0b8d7ce298",
+   "bytes": 3857644,
+   "version": "AS-01",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "asean:railway",
+   "path": "asean/asean-link.glb",
+   "sha256": "a08b65935243a975928be5f13ebd8b171310fe89932397b86cf9a5baddc0ab69",
+   "bytes": 6520552,
+   "version": "AS-01",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "senayan:station",
+   "path": "senayan/senayan-city.glb",
+   "sha256": "2301b260a9c75d3bac45138188181b9cda85606e5cab2d72513d58f6a1fd9a1b",
+   "bytes": 8649208,
+   "version": "SN-02",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "senayan:railway",
+   "path": "senayan/senayan-link.glb",
+   "sha256": "22125e41f22ddd4d04a07a455d4224189316e48b07c5bdcde1cb0e9ef8fab87d",
+   "bytes": 21897444,
+   "version": "SN-02",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "istora:station",
+   "path": "istora/istora-city.glb",
+   "sha256": "7c19bddf56e84bbb42cdd8a2f42b79d193b10fc3f3a5a66d91ac01be97dfc4c7",
+   "bytes": 7330976,
+   "version": "IS-01",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "istora:railway",
+   "path": "istora/istora-link.glb",
+   "sha256": "5e36d9d72267a749dd737589d6e392184f540c34cfab0367362d99c8068e9870",
+   "bytes": 11970576,
+   "version": "IS-01",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "benhil:station",
+   "path": "benhil/benhil-city.glb",
+   "sha256": "ffa1df23fa9d9ffa47257ac9f8ffda97b0412a3adff1a3598ab6c2887010d505",
+   "bytes": 8869612,
+   "version": "BH-02",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "benhil:railway",
+   "path": "benhil/benhil-link.glb",
+   "sha256": "86db8494df250814f5a430a4c75f2dfbff32d1383b0ec903923fc83b7c27bbdf",
+   "bytes": 19234016,
+   "version": "BH-02",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "setia:station",
+   "path": "setia/setia-city.glb",
+   "sha256": "08a36daf302b9961e158aa15f30d5a1b8d7196e680becc786e06d79ccc356fc5",
+   "bytes": 9641168,
+   "version": "ST-02",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "setia:railway",
+   "path": "setia/setia-link.glb",
+   "sha256": "0c98cee0b56bb7b54e52d3dcad85825aa3616bf05db5bb5ad12fb63cc04720a5",
+   "bytes": 13336948,
+   "version": "ST-02",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "dukuh:station",
+   "path": "dukuh/dukuh-city.glb",
+   "sha256": "0c3f178aaa216bcd748e0f98b338a4df3b82aec31281641f32856aa49d12e54e",
+   "bytes": 10389448,
+   "version": "DA-01",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "dukuh:railway",
+   "path": "dukuh/dukuh-link.glb",
+   "sha256": "66d7c23f7298138dd5a2d930bfb56ab9257c637007db2da63912c6150d2f7dab",
+   "bytes": 17713940,
+   "version": "DA-01",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "hi:station",
+   "path": "hi/hi-city.glb",
+   "sha256": "dce3fae72329e59f7d764f7e7143917eb8d12fa2e349ed4d9353d90bdc970d2a",
+   "bytes": 13879172,
+   "version": "HI-01",
+   "frame": "station-local, metres, x along, y up, turned by bearing",
+   "scale": 1,
+   "frozen": true
+  },
+  {
+   "id": "hi:railway",
+   "path": "hi/hi-link.glb",
+   "sha256": "6ff7d6d72d468cf89700d8695a28264f5fd6a96f028ef145f7cf79df963105a0",
+   "bytes": 17947588,
+   "version": "HI-01",
+   "frame": "local metric, metres",
+   "scale": 1,
+   "frozen": true
+  }
+ ],
+ "line": {
+  "file": "line.json.gz",
+  "rows": 5697,
+  "columns": [
+   "x",
+   "z",
+   "railAboveStreet",
+   "normalX",
+   "normalZ",
+   "halfSpacing"
+  ],
+  "plan": "derived from OpenStreetMap, fitted and approved",
+  "heights": "documented at nine stations, illustrative between stations",
+  "sha256": "c402fcc72ec05129c5e30f71550918c1095a9cd1557f603f31c4d67cb68c422c"
+ },
+ "speeds": {
+  "elevated": {
+   "value": 100,
+   "unit": "km/h",
+   "status": "officially documented",
+   "source": "Toyo Denki technical report 140 (2019), maximum train speed"
+  },
+  "underground": {
+   "value": 80,
+   "unit": "km/h",
+   "status": "officially documented",
+   "source": "JICA, MRT East-West Line study, table 4.1-1, tunnel design speed. The study applies the North-South Line criteria"
+  },
+  "train": {
+   "value": 100,
+   "unit": "km/h",
+   "status": "officially documented",
+   "source": "Toyo Denki technical report 140 (2019), main specifications"
+  },
+  "acceleration": {
+   "value": 0.92,
+   "unit": "m/s2",
+   "status": "officially documented",
+   "source": "Toyo Denki technical report 140 (2019), starting acceleration. Held constant here, which is a simplification"
+  },
+  "deceleration": {
+   "value": 0.8,
+   "unit": "m/s2",
+   "status": "officially documented",
+   "source": "Toyo Denki technical report 140 (2019), maximum braking"
+  },
+  "curves": {
+   "status": "unavailable",
+   "source": "no published restriction found"
+  },
+  "spare": {
+   "value": 24,
+   "unit": "s",
+   "status": "derived",
+   "source": "spare time per leg. fitted to published MRT Jakarta departures read on 23 December 2026. The dwell part is the middle of JICA table 4.3-8, off-peak"
+  }
+ },
+ "crossovers": [
+  {
+   "station": "blokm",
+   "kind": "storage track between the platforms",
+   "status": "documented",
+   "movement": "not simulated"
+  },
+  {
+   "station": "hi",
+   "kind": "scissors crossover south of the platforms",
+   "status": "documented, position estimated",
+   "movement": "not simulated"
+  },
+  {
+   "station": "lebak",
+   "kind": "depot lead",
+   "status": "mapped",
+   "movement": "not simulated"
+  }
+ ]
+}

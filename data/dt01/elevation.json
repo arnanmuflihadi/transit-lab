@@ -1,0 +1,146 @@
+{
+ "schema": "dt01-elevation-1",
+ "source": {
+  "id": "COP-DEM-GLO-30",
+  "file": "Copernicus_DSM_COG_10_S07_00_E106_00_DEM.tif",
+  "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S07_00_E106_00_DEM/Copernicus_DSM_COG_10_S07_00_E106_00_DEM.tif",
+  "sha256": "4ef7f2d546047858ca149c5888c3217de61d7610edb2acbbf7e35f44697be82a",
+  "kind": "digital surface model, includes buildings and trees",
+  "spacingArcsec": 1,
+  "horizontal": "WGS 84, EPSG:4326",
+  "vertical": "EGM2008, EPSG:3855",
+  "sensed": "2010 to 2015, before the MRT opened",
+  "publishedVerticalAccuracyM": {
+   "value": 4,
+   "measure": "absolute, 90% linear error, global figure"
+  },
+  "licence": "Licence for Copernicus DEM instance COP-DEM-GLO-30-F",
+  "licenceSha256": "9cd37d37ea654bbcaf0a2e059e6a3a5b5f76072824d8dd860ccf274ada8951bd",
+  "notice": "Produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "liability": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30."
+ },
+ "width": 705,
+ "height": 891,
+ "lon0": 106.7,
+ "lat0": -6.117777777777778,
+ "dLon": 0.0002777777777777778,
+ "dLat": -0.0002777777777777778,
+ "unitM": 0.01,
+ "layers": [
+  "surface",
+  "ground"
+ ],
+ "missing": -32768,
+ "file": "elevation.bin.gz",
+ "sha256": "abf3151b3ad00ee7000c6bd1954886fb7932c8c783e2e50f4ad126b70ec2d62b",
+ "bounds": [
+  106.7,
+  -6.365,
+  106.89555555555556,
+  -6.117777777777778
+ ],
+ "ground": {
+  "status": "derived estimate, not a measured bare-earth model",
+  "method": "median over 150 m, blended to the 35th percentile over 630 m where heights scatter by 6 to 12 m within 330 m",
+  "hiddenBlockTest": {
+   "bias": 0.17,
+   "rms": 2.88,
+   "p90": 4.52,
+   "stations": [
+    40.0,
+    37.1,
+    34.1,
+    32.2,
+    31.2,
+    28.6,
+    26.9,
+    17.3,
+    16.3,
+    13.8,
+    12.0,
+    6.8,
+    6.7
+   ],
+   "lowest": 1.5,
+   "p99slopePct": 4.3
+  },
+  "openPixels": 69494,
+  "test": "pixels with no mapped building within 45 m, hidden in 500 m blocks; central Jakarta has no such pixels in this file set"
+ },
+ "airports": {
+  "source": "OurAirports airports.csv, public domain",
+  "rows": [
+   [
+    "WI1C Rumpin",
+    68.0,
+    65.5
+   ],
+   [
+    "WIAJ Atang Senjaya",
+    164.0,
+    170.4
+   ],
+   [
+    "WICB Budiarto",
+    46.0,
+    42.0
+   ],
+   [
+    "WIHC Wiladatika",
+    64.0,
+    61.0
+   ],
+   [
+    "WIHH Halim Perdanakusuma",
+    25.6,
+    22.9
+   ],
+   [
+    "WIHP Pondok Cabe",
+    61.0,
+    61.1
+   ],
+   [
+    "WIII Soekarno-Hatta",
+    10.4,
+    11.3
+   ]
+  ],
+  "columns": [
+   "airport",
+   "published m",
+   "surface m"
+  ],
+  "medianAbsM": 2.7,
+  "worstM": 6.4
+ },
+ "check": {
+  "source": "SRTM (Skadi mirror)",
+  "surfaceOpenMedianM": -0.58,
+  "surfaceOpenSpreadP90M": 5.1,
+  "groundMedianM": -0.77,
+  "groundSpreadP90M": 2.22,
+  "note": "EGM96 against EGM2008 not reconciled, so part of the median is a datum difference"
+ },
+ "uncertaintyM": {
+  "surface": 4,
+  "ground": 6,
+  "basis": "surface: published 90% absolute accuracy. ground: that figure combined with the 4.5 m hidden-block error, about 90%. Worse between tall towers, where the radar surface itself fails"
+ },
+ "tiles": {
+  "path": "relief/{layer}/{z}/{x}/{y}.png",
+  "encoding": "terrarium",
+  "tileSize": 256,
+  "minzoom": 11,
+  "maxzoom": 13,
+  "bounds": [
+   106.69921875,
+   -6.402648405963893,
+   106.962890625,
+   -6.053161295714073
+  ],
+  "count": 132,
+  "bytes": 6278069,
+  "stepM": 0.0625
+ }
+}
