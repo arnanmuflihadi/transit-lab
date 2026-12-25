@@ -1,0 +1,597 @@
+{
+ "station": "Lebak Bulus",
+ "version": "LB-02",
+ "observed": "2026-12-20",
+ "asBuiltVerified": [],
+ "sources": {
+  "operator": {
+   "title": "MRT Jakarta · current station facts",
+   "url": "https://jakartamrt.co.id/layanan-pelanggan/stasiun/stasiun-lebak-bulus",
+   "publication": null,
+   "observed": "2026-12-20",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "prior": {
+   "title": "MRT Jakarta · earlier station profile",
+   "url": "https://jakartamrt.co.id/id/stasiun/stasiun-lebak-bulus",
+   "publication": null,
+   "observed": "2026-12-20",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "profile": {
+   "title": "MRT Jakarta · business profile",
+   "url": "https://bisnis.jakartamrt.co.id/naming-right",
+   "publication": null,
+   "observed": "2026-12-19",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "civil": {
+   "title": "MRT Jakarta · annual report p.152",
+   "url": "https://jakartamrt.co.id/sites/default/files/2020-07/Annual-Report-MRT-Jakarta-2016.pdf#page=152",
+   "publication": "2016 report",
+   "observed": "2026-12-20",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "supplier": {
+   "title": "WIKA Beton · box girders",
+   "url": "https://www.wika-beton.co.id/portofolio/mass-rapid-transit-jakarta/",
+   "publication": null,
+   "observed": "2026-12-20",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "JICA": {
+   "title": "JICA · station area development fig. 4.1-8",
+   "url": "https://openjicareport.jica.go.jp/pdf/12235008.pdf#page=105",
+   "publication": "2015",
+   "observed": "2026-12-20",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "BIM": {
+   "title": "GeoBIM Indonesia · Phase 1",
+   "url": "https://geobimindo.com/portfolio/mrt-phase-1",
+   "publication": null,
+   "observed": "2026-12-19",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "concept": {
+   "title": "GUJO · competition entry",
+   "url": "https://gujoarchitects.co.id/proyek/detail/mrt-lebak-bulus-station-competition",
+   "publication": null,
+   "observed": "2026-12-19",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "aerial": {
+   "title": "MRT Jakarta via detikFinance · pre-bridge aerial",
+   "url": "https://finance.detik.com/infrastruktur/d-4746673/poins-square-jadi-mal-kedua-yang-nyambung-langsung-stasiun-mrt",
+   "publication": "2019-10-15",
+   "observed": "2026-12-20",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "opening": {
+   "title": "MRT Jakarta · Simpang Temu opening",
+   "url": "https://jakartamrt.co.id/id/siaran-pers/simpang-temu-lebak-bulus-dibuka-untuk-publik",
+   "publication": "2023-01-04",
+   "observed": "2026-12-20",
+   "rights": "Link and factual reference only. No asset rights inferred."
+  },
+  "osm": {
+   "title": "© OpenStreetMap contributors · Java 261206",
+   "url": "https://www.openstreetmap.org/way/661773068",
+   "publication": "2026-12-06 snapshot label",
+   "observed": "2026-12-20",
+   "rights": "ODbL 1.0 · https://www.openstreetmap.org/copyright",
+   "sha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9"
+  },
+  "way": {
+   "title": "Covered footway 1239255160",
+   "url": "https://www.openstreetmap.org/way/1239255160",
+   "publication": "2026-12-06 snapshot label",
+   "observed": "2026-12-20",
+   "rights": "ODbL 1.0 · https://www.openstreetmap.org/copyright"
+  },
+  "base": {
+   "title": "Earlier model and D48 clearance screen",
+   "url": "../jire-mrt1/review.md",
+   "publication": "2026-12-20",
+   "observed": "2026-12-20",
+   "rights": "Project-local preview only"
+  },
+  "facade": {
+   "title": "Medelam · Stasiun MRT Lebak Bulus (Maret 2025)",
+   "url": "https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Lebak_Bulus_(Maret_2025).jpg",
+   "publication": "30 March 2025, 11:18:17",
+   "observed": "2026-12-19",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized",
+   "image": "ref/facade.jpg",
+   "sha256": "0a03d0d68b7522c785bb8581e349dc5d603545253e6364ce2e7bb86576347605"
+  },
+  "platform": {
+   "title": "Syaifan Bahtiar Nirwansyah · Suasana Stasiun MRT Lebak Bulus",
+   "url": "https://commons.wikimedia.org/wiki/File:Suasana_Stasiun_MRT_Lebak_Bulus.jpg",
+   "publication": "19 March 2019, 11:40:49",
+   "observed": "2026-12-19",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized",
+   "image": "ref/platform.jpg",
+   "sha256": "a4fe85a4291dd3358d08826cc182acb4b411b2ad0599f5f7550809c0de5860bf"
+  },
+  "entrance": {
+   "title": "VulcanSphere · Lebak Bulus MRT Station entrance",
+   "url": "https://commons.wikimedia.org/wiki/File:Lebak_Bulus_MRT_Station_entrance.jpg",
+   "publication": "22 March 2019, 14:42:49",
+   "observed": "2026-12-19",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized",
+   "image": "ref/entrance.jpg",
+   "sha256": "fcf626b6a36c3e659525b56a1e3ac5f80f853e7c7ff6d6c531ac5469f55ba521"
+  },
+  "doors": {
+   "title": "Firadrn · MRT Lebak Bulus",
+   "url": "https://commons.wikimedia.org/wiki/File:MRT_Lebak_Bulus.jpg",
+   "publication": "1 January 2022",
+   "observed": "2026-12-19",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized",
+   "image": "ref/doors.jpg",
+   "sha256": "a249fe1dad4b61251d8b0a67cae35a15790484c472c221e8ade62abb9e4d4495"
+  },
+  "side": {
+   "title": "Alif Mikail · Depo MRT Jakarta Lebak Bulus",
+   "url": "https://commons.wikimedia.org/wiki/File:Depo_MRT_Jakarta_Lebak_Bulus.jpg",
+   "publication": "17 May 2023 (according to Exif data)",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized",
+   "image": "ref/side.jpg",
+   "sha256": "9f9e1235058798530013932314673cae7ce127c16f58d65b47b8674414275aa9"
+  },
+  "construction": {
+   "title": "Humboldt · Jakarta MRT construction Lebak Bulus 1",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_construction_Lebak_Bulus_1.jpg",
+   "publication": "13 August 2017, 11:23:20",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized",
+   "image": "ref/construction.jpg",
+   "sha256": "ddf2b023355ed898497122dd79eaa9c56d3de2f8c7d303d8e6599a0de17de0e9"
+  },
+  "wire": {
+   "title": "VulcanSphere · Ratangga arriving at Lebak Bulus MRT Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Ratangga_arriving_at_Lebak_Bulus_MRT_Station.jpg",
+   "publication": "29 March 2019, 16:08:19",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized",
+   "image": "ref/wire.jpg",
+   "sha256": "f26d5ba0305ff3617f9145f50036494b6aaf17a6678aa5bdcf5f5e16695de4d4"
+  }
+ },
+ "parameters": [
+  {
+   "name": "Station anchor",
+   "value": [
+    106.7749355,
+    -6.2892744
+   ],
+   "classification": "Secondary-source specification",
+   "sources": [
+    "osm"
+   ],
+   "limit": "WGS84 longitude, latitude. Node 6577753463. Visual origin only."
+  },
+  {
+   "name": "Footprint",
+   "value": {
+    "id": "w661773068",
+    "ring": [
+     [
+      106.7738941,
+      -6.2891078
+     ],
+     [
+      106.775311,
+      -6.289146
+     ],
+     [
+      106.7757653,
+      -6.2891567
+     ],
+     [
+      106.7757645,
+      -6.2891859
+     ],
+     [
+      106.7757583,
+      -6.2894198
+     ],
+     [
+      106.775396,
+      -6.2894103
+     ],
+     [
+      106.7753954,
+      -6.2894336
+     ],
+     [
+      106.7753946,
+      -6.2894658
+     ],
+     [
+      106.7753941,
+      -6.2894846
+     ],
+     [
+      106.7744745,
+      -6.2894606
+     ],
+     [
+      106.7744743,
+      -6.2894375
+     ],
+     [
+      106.7744764,
+      -6.2893863
+     ],
+     [
+      106.7738872,
+      -6.2893709
+     ],
+     [
+      106.7738932,
+      -6.2891429
+     ],
+     [
+      106.7738941,
+      -6.2891078
+     ]
+    ],
+    "axis": 91.5,
+    "length": 207.16,
+    "width": 37.32
+   },
+   "classification": "Secondary-source specification",
+   "sources": [
+    "osm"
+   ],
+   "limit": "207.16 × 37.32 m enclosing rectangle includes wing. Axis 91.50° clockwise from north."
+  },
+  {
+   "name": "Published length",
+   "value": "200 / 300 m",
+   "classification": "Official design specification",
+   "sources": [
+    "operator",
+    "prior",
+    "profile"
+   ],
+   "limit": "Different published extents. Model follows the building outline."
+  },
+  {
+   "name": "Published width",
+   "value": "33.8 m",
+   "classification": "Official design specification",
+   "sources": [
+    "operator",
+    "prior",
+    "profile"
+   ],
+   "limit": "Limits of the published section are unresolved."
+  },
+  {
+   "name": "Published crown",
+   "value": "20.9 m",
+   "classification": "Official design specification",
+   "sources": [
+    "operator",
+    "prior"
+   ],
+   "limit": "Approximate height above road. No surveyed datum."
+  },
+  {
+   "name": "Platform elevation",
+   "value": "12.45 m",
+   "classification": "Official design specification",
+   "sources": [
+    "operator",
+    "prior"
+   ],
+   "limit": "Street reference. Independent of rail service data."
+  },
+  {
+   "name": "Roof profile",
+   "value": "Shallow silver vault with dark longitudinal divide",
+   "classification": "Photo-derived estimate",
+   "sources": [
+    "aerial",
+    "platform",
+    "doors"
+   ],
+   "limit": "Estimated 144 m cover, 29.3 m span and rib spacing. Aerial predates the bridge."
+  },
+  {
+   "name": "Cladding",
+   "value": "Zinc aluminium panels, green palette",
+   "classification": "Official design specification",
+   "sources": [
+    "prior",
+    "operator"
+   ],
+   "limit": "No measured colour samples."
+  },
+  {
+   "name": "East elevation",
+   "value": "Divided green end panels, low dark station name band",
+   "classification": "Photo-derived estimate",
+   "sources": [
+    "facade"
+   ],
+   "limit": "Panel pitch, saturation and lettering are estimates."
+  },
+  {
+   "name": "Side elevation",
+   "value": "Metal louvres, green trim, projecting access",
+   "classification": "Photo-derived estimate",
+   "sources": [
+    "entrance",
+    "side"
+   ],
+   "limit": "Oblique views only. No calibrated full side elevation."
+  },
+  {
+   "name": "Rail support type",
+   "value": "Precast concrete box girder and single pier",
+   "classification": "Official design specification",
+   "sources": [
+    "civil",
+    "supplier",
+    "construction"
+   ],
+   "limit": "Phase-level typology. Exact spans unavailable."
+  },
+  {
+   "name": "Vertical layout",
+   "value": "Street, concourse and raised side platforms",
+   "classification": "Secondary-source specification",
+   "sources": [
+    "prior",
+    "platform",
+    "osm"
+   ],
+   "limit": "Concourse assumed 7.12 m. Internal circulation omitted."
+  },
+  {
+   "name": "Platform shape",
+   "value": {
+    "w1484026206": [
+     [
+      -68.46189587704339,
+      4.964772599976641
+     ],
+     [
+      -68.37335802322923,
+      10.41607080004178
+     ],
+     [
+      62.961481676428775,
+      8.304107400010253
+     ],
+     [
+      62.8729438210421,
+      2.852809200045158
+     ],
+     [
+      -68.46189587704339,
+      4.964772599976641
+     ]
+    ],
+    "w1484026207": [
+     [
+      -68.82711452658077,
+      -6.8998176000022795
+     ],
+     [
+      -68.73857667276661,
+      -1.4485194000353658
+     ],
+     [
+      62.59626302689139,
+      -3.5604827999686677
+     ],
+     [
+      62.50772517307723,
+      -9.011781000031988
+     ],
+     [
+      -68.82711452658077,
+      -6.8998176000022795
+     ]
+    ]
+   },
+   "classification": "Secondary-source specification",
+   "sources": [
+    "osm"
+   ],
+   "limit": "Original mapped polygons in local east/north metres conflict with the car envelopes."
+  },
+  {
+   "name": "Display edges",
+   "value": "1.83 m lateral offset",
+   "classification": "Illustrative assumption",
+   "sources": [
+    "base",
+    "platform"
+   ],
+   "limit": "Preserves the two track centre lines. No verified door positions."
+  },
+  {
+   "name": "Running lines",
+   "value": [
+    "w898547115",
+    "w898547117"
+   ],
+   "classification": "Secondary-source specification",
+   "sources": [
+    "osm"
+   ],
+   "limit": "Two elevated tracks. Station chord 91.10°. Display joins adjusted up to 0.213 m."
+  },
+  {
+   "name": "Wire and rail levels",
+   "value": "16.40 and 11.35 m at station",
+   "classification": "Illustrative assumption",
+   "sources": [
+    "wire",
+    "doors",
+    "base"
+   ],
+   "limit": "Catenary configuration from photographs. Heights and transition grades unmeasured."
+  },
+  {
+   "name": "Entrances",
+   "value": [
+    {
+     "id": "n11512591636",
+     "label": null,
+     "lonlat": [
+      106.7753946,
+      -6.2894658
+     ],
+     "local": [
+      50.80966116618583,
+      -21.16386360003162
+     ]
+    },
+    {
+     "id": "n11512591650",
+     "label": "D",
+     "lonlat": [
+      106.7744743,
+      -6.2894375
+     ],
+     "local": [
+      -51.04207303421663,
+      -18.03461939999761
+     ]
+    },
+    {
+     "id": "n11512591660",
+     "label": "F",
+     "lonlat": [
+      106.7753954,
+      -6.2894336
+     ],
+     "local": [
+      50.89819901999908,
+      -17.603380799966544
+     ]
+    },
+    {
+     "id": "n11512591668",
+     "label": "A",
+     "lonlat": [
+      106.7738932,
+      -6.2891429
+     ],
+     "local": [
+      -115.35375698798816,
+      14.54048100001819
+     ]
+    },
+    {
+     "id": "n11512593771",
+     "label": "C",
+     "lonlat": [
+      106.7757645,
+      -6.2891859
+     ],
+     "local": [
+      91.74735157159284,
+      9.785799000041152
+     ]
+    },
+    {
+     "id": "n11512593774",
+     "label": "B",
+     "lonlat": [
+      106.775311,
+      -6.289146
+     ],
+     "local": [
+      41.55745538682186,
+      14.19770160004009
+     ]
+    },
+    {
+     "id": "n13724422004",
+     "label": "E",
+     "lonlat": [
+      106.7749018,
+      -6.2894585
+     ],
+     "local": [
+      -3.7296571149036026,
+      -20.35667340002692
+     ]
+    }
+   ],
+   "classification": "Secondary-source specification",
+   "sources": [
+    "osm"
+   ],
+   "limit": "Candidates A–F and one unnamed. Five stair alignments modeled. C, D and F road conflicts. E unresolved."
+  },
+  {
+   "name": "Access shell",
+   "value": "Framed glazing and pale metal canopy",
+   "classification": "Photo-derived estimate",
+   "sources": [
+    "entrance",
+    "facade"
+   ],
+   "limit": "Cannot assign the exact gate in the close photograph."
+  },
+  {
+   "name": "Pedestrian connection",
+   "value": "307.5 m reported",
+   "classification": "Official design specification",
+   "sources": [
+    "opening"
+   ],
+   "limit": "Opened in December 2022. No survey or exact endpoints supplied."
+  },
+  {
+   "name": "Mapped link",
+   "value": "305.45 m",
+   "classification": "Secondary-source specification",
+   "sources": [
+    "way",
+    "osm"
+   ],
+   "limit": "Retained without stretching. The map and reported length differ."
+  },
+  {
+   "name": "Bridge shell",
+   "value": "Light rounded roof and dark window strips",
+   "classification": "Photo-derived estimate",
+   "sources": [
+    "side"
+   ],
+   "limit": "4.2 m width and pier positions assumed. Posts held over estimated road surfaces."
+  },
+  {
+   "name": "Support dimensions",
+   "value": "Unverified",
+   "classification": "Illustrative assumption",
+   "sources": [
+    "civil",
+    "construction"
+   ],
+   "limit": "Only graphic placement. Earlier portal assumptions retained where clear of the bridge."
+  },
+  {
+   "name": "As-built drawing and underground transition",
+   "value": null,
+   "classification": "Unknown",
+   "sources": [
+    "BIM",
+    "JICA",
+    "concept"
+   ],
+   "limit": "No licensed construction geometry located. Tunnel work outside this elevated site."
+  }
+ ]
+}

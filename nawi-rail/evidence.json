@@ -1,0 +1,318 @@
+{
+ "station": {
+  "name": "Haji Nawi",
+  "node": "n6196107728",
+  "lonlat": [
+   106.7973262,
+   -6.2666947
+  ],
+  "axis": 2.92,
+  "footprint": {
+   "id": "w661773065",
+   "ring": [
+    [
+     106.7974001,
+     -6.2674117
+    ],
+    [
+     106.7971753,
+     -6.2673992
+    ],
+    [
+     106.7971975,
+     -6.2670047
+    ],
+    [
+     106.7972391,
+     -6.2662668
+    ],
+    [
+     106.7972603,
+     -6.2658893
+    ],
+    [
+     106.7974849,
+     -6.2659018
+    ],
+    [
+     106.7974647,
+     -6.2662624
+    ],
+    [
+     106.7974224,
+     -6.2670144
+    ],
+    [
+     106.7974001,
+     -6.2674117
+    ]
+   ],
+   "axis": 3.22,
+   "length": 167.24,
+   "width": 24.92
+  },
+  "tracks": [
+   "w898547118",
+   "w898547116"
+  ],
+  "entrances": [
+   {
+    "id": "n10119709555",
+    "label": "A",
+    "lonlat": [
+     106.7971975,
+     -6.2670047
+    ]
+   },
+   {
+    "id": "n10119709559",
+    "label": "B",
+    "lonlat": [
+     106.7972391,
+     -6.2662668
+    ]
+   },
+   {
+    "id": "n10119754535",
+    "label": "E",
+    "lonlat": [
+     106.7974647,
+     -6.2662624
+    ]
+   },
+   {
+    "id": "n12041655730",
+    "label": "C",
+    "lonlat": [
+     106.7974495,
+     -6.2670552
+    ]
+   },
+   {
+    "id": "n12041655731",
+    "label": "D",
+    "lonlat": [
+     106.7974546,
+     -6.2669636
+    ]
+   }
+  ],
+  "classification": "elevated",
+  "facade": "Betawi ornament theme",
+  "roof": "Profile unverified",
+  "platform": "edge geometry unverified",
+  "published_m": "No adopted dimensions",
+  "photo": {
+   "page": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_TS11_leaving_Haji_Nawi_Station.jpg",
+   "use": "link only",
+   "author": "Irfan Muhammad",
+   "date": "16 July 2019, 13:48:41",
+   "license": "CC BY-SA 4.0"
+  },
+  "uncertainty": "Published scope may differ from OSM. Entrances within 255 m are candidates. Cladding, dimensions and clearances require confirmation."
+ },
+ "sources": {
+  "mrt": {
+   "title": "MRT Jakarta · Haji Nawi",
+   "url": "https://landingpage-dev.jakartamrt.co.id/id/stasiun/stasiun-haji-nawi",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Reference only"
+  },
+  "profile": {
+   "title": "MRT Jakarta · business profile",
+   "url": "https://bisnis.jakartamrt.co.id/naming-right",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Reference only",
+   "sha256": "76374ce12f57ab468e3b045522b4874f91a6c04af34bdb3fc06771ce62a6f1f3"
+  },
+  "front": {
+   "title": "MRT Jakarta · business profile exterior photograph",
+   "url": "https://cms-bisnis.jakartamrt.co.id/images/haji-nawi.png",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Operator image · link only"
+  },
+  "contract": {
+   "title": "PT MRT Jakarta · CP103 scope",
+   "url": "https://djpk.kemenkeu.go.id/wp-content/uploads/2021/03/Foto-Kontraktor-Proyek-MRT-Jakarta-Fase-1-dan-Fase-2.pdf#page=2",
+   "publication": "2021",
+   "observed": "2026-12-20",
+   "rights": "Reference only"
+  },
+  "engineering": {
+   "title": "Hewson · CP103 common form",
+   "url": "https://new.archify.com/hk/project/jakarta-mrt-contract-cp103-stations",
+   "publication": "Undated",
+   "observed": "2026-12-20",
+   "rights": "Reference only"
+  },
+  "design": {
+   "title": "Gigi balang · early design only",
+   "url": "https://kumparan.com/kumparanbisnis/berdiri-dua-lantai-stasiun-mrt-haji-nawi-dipenuhi-ornamen-gigi-balang",
+   "publication": "2017",
+   "observed": "2026-12-20",
+   "rights": "Reference only"
+  },
+  "aerial": {
+   "title": "Detik · construction aerial, link only",
+   "url": "https://finance.detik.com/foto-bisnis/d-4382201/lagi-dibangun-begini-desain-stasiun-layang-mrt-jakarta",
+   "publication": "2019",
+   "observed": "2026-12-20",
+   "rights": "Reference only"
+  },
+  "osm": {
+   "title": "© OpenStreetMap contributors · Java snapshot",
+   "url": "https://www.openstreetmap.org/way/661773065",
+   "publication": "2026-12-06T21:21:20Z",
+   "observed": "2026-12-20",
+   "rights": "ODbL 1.0",
+   "sha256": "df3bc640ef5920a864ae942e8f72f4f4ce6a6a63635d291b4a4e682b2eb8e5f9"
+  },
+  "kit": {
+   "title": "JIRE elevated section and W1 display frame",
+   "url": "site.json",
+   "publication": "Local snapshot",
+   "observed": "2026-12-20",
+   "rights": "Local review"
+  },
+  "sign": {
+   "title": "VulcanSphere · Jakarta MRT Haji Nawi MRT Station signage",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Haji_Nawi_MRT_Station_signage.jpg",
+   "publication": "25 March 2019, 19:05:54",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_Haji_Nawi_MRT_Station_signage.jpg",
+   "sha256": "1e138b6b526d2da519c339f2443f73c807a273123aede3207392b958461d629d",
+   "previewSha256": "1a7553d5e7e4af05e89e8d3a306db6932022c33020c795dbea6d40584a41cbfd"
+  },
+  "train": {
+   "title": "Irfan Muhammad · Jakarta MRT TS11 leaving Haji Nawi Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakarta_MRT_TS11_leaving_Haji_Nawi_Station.jpg",
+   "publication": "16 July 2019, 13:48:41",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Jakarta_MRT_TS11_leaving_Haji_Nawi_Station.jpg",
+   "sha256": "d0622a8ddee7a4c77867d313fedf101365c396328d00dcd49bbe5be1b235a51a",
+   "previewSha256": "2a05267897a5a9bfc2d5e39611bcb95c2d253ac7e66e9d2a3104f6b4ab1d82d1"
+  },
+  "platform": {
+   "title": "Medelam · Kereta MRT Jakarta dengan livery Telkomsel",
+   "url": "https://commons.wikimedia.org/wiki/File:Kereta_MRT_Jakarta_dengan_livery_Telkomsel.jpg",
+   "publication": "18 October 2024, 20:13:50",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by-sa/4.0 · resized only",
+   "image": "ref/Kereta_MRT_Jakarta_dengan_livery_Telkomsel.jpg",
+   "sha256": "906b8930c38c801882abba5a14d6aac6fe2012456d9183e6ae6fb89d47f00ff0",
+   "previewSha256": "a670ab37974f489f2d283e2cf0a8541eac2c29bb6841d891781a11ef23501ed6"
+  },
+  "arch": {
+   "title": "VulcanSphere · Ratangga arriving at Haji Nawi MRT Station",
+   "url": "https://commons.wikimedia.org/wiki/File:Ratangga_arriving_at_Haji_Nawi_MRT_Station.jpg",
+   "publication": "5 April 2019, 17:54:51",
+   "observed": "2026-12-20",
+   "rights": "https://creativecommons.org/licenses/by/4.0 · resized only",
+   "image": "ref/Ratangga_arriving_at_Haji_Nawi_MRT_Station.jpg",
+   "sha256": "a91ab1e4fe5df8f7a9c596f74aaaa3969f048f4602ba0e04d9edb3cdef105e54",
+   "previewSha256": "944d0b3811047467434d3d85276b3bf2e0034000c10b452abb31f9d4ba9601cd"
+  }
+ },
+ "parameters": [
+  {
+   "name": "Station identity",
+   "classification": "Official design specification",
+   "value": "Haji Nawi · SHJN · elevated CP103",
+   "limit": "Operator identifies Betawi architectural influences. No dimensioned completed section adopted.",
+   "sources": [
+    "profile",
+    "mrt",
+    "contract"
+   ]
+  },
+  {
+   "name": "Registration",
+   "classification": "Secondary-source specification",
+   "value": "167.24 × 24.92 m · 3.22° east of north",
+   "limit": "Mapped envelope. Use its centroid, preserve the separate station node and both tracks.",
+   "sources": [
+    "osm"
+   ]
+  },
+  {
+   "name": "Platform and roof heights",
+   "classification": "Illustrative assumption",
+   "value": "16.3 m and 25.45 m above local zero",
+   "limit": "Common graphic platform datum with Cipete Raya. Estimated crown and 132 m canopy.",
+   "sources": [
+    "kit",
+    "arch"
+   ]
+  },
+  {
+   "name": "Roof and ends",
+   "classification": "Photo-derived estimate",
+   "value": "Open arched trusses with central dropper and suspended light strips",
+   "limit": "Photos show the underside. Outer cladding, web geometry, spacing and colour are inferred.",
+   "sources": [
+    "arch",
+    "platform",
+    "engineering"
+   ]
+  },
+  {
+   "name": "Concourse",
+   "classification": "Illustrative assumption",
+   "value": "Ochre returns, raised white letters and exposed concrete piers",
+   "limit": "Betawi character supported by operator. Pattern comes from design proposals. Sign reference is indoors. The operator view shows an offset wordmark and a projecting end bay. Opposite end and side screens are inferred.",
+   "sources": [
+    "front",
+    "profile",
+    "design",
+    "sign",
+    "aerial"
+   ]
+  },
+  {
+   "name": "Access",
+   "classification": "Secondary-source specification",
+   "value": "A–E and two mapped lift locations",
+   "limit": "D has a conveying tag. Landing, gate identity, canopy and stair dimensions are estimates. No validated transfers.",
+   "sources": [
+    "osm"
+   ]
+  },
+  {
+   "name": "Platforms",
+   "classification": "Photo-derived estimate",
+   "value": "Two sides, glazed half-height screens with dark frames and marked queues",
+   "limit": "Do not infer exact door positions.",
+   "sources": [
+    "platform",
+    "arch"
+   ]
+  },
+  {
+   "name": "Rail section",
+   "classification": "Illustrative assumption",
+   "value": "3.8 m track centres at station · 1.067 m gauge",
+   "limit": "Join at Cipete uses its 5 m display spacing. Grade, supports, contact system and clearance are illustrative.",
+   "sources": [
+    "osm",
+    "kit",
+    "train"
+   ]
+  },
+  {
+   "name": "As-built evidence",
+   "classification": "Unknown",
+   "value": "No verified reusable BIM or construction section adopted",
+   "limit": "Aerial, both exterior elevations and individual entrances lack matched licensed photographs.",
+   "sources": [
+    "engineering",
+    "contract",
+    "aerial"
+   ]
+  }
+ ]
+}

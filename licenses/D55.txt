@@ -1,0 +1,10 @@
+Jakarta Transit Lab · Metropolitan data
+OpenStreetMap contributors, ODbL 1.0: https://www.openstreetmap.org/copyright
+Geofabrik Java snapshot 2026-12-06: https://download.geofabrik.de/asia/indonesia/java/java-261206.osm.pbf
+Administrative outlines: BPS, WFP and OCHA ROAP via geoBoundaries, Indonesia ADM2 2020, CC BY 3.0 IGO.
+https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM2/
+Published bus display geometry: PT Transportasi Jakarta, archived Phase C02 GTFS, CC BY 4.0 per the pinned C02 source manifest.
+https://ppid.transjakarta.co.id/informasi/berkala/gtfs
+3D engine: JakSim by 0xNihilist (MIT); see JakSim-MIT.txt.
+https://github.com/alexandephilia/JakSim
+The separate owner-review source register records exact hashes, derived exclusions and scope.
